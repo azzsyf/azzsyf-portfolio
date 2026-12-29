@@ -1,988 +1,1660 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id" data-theme="dark">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>azzsyf — Full-Stack Web Developer & AI Builder | ZADEV.ID</title>
-  <meta
-    name="description"
-    content="Portofolio resmi azzsyf (ZADEV.ID) — Full-Stack Web Developer di PT Dimensi Jaringan Bersinar (Upaznet) & AI Builder. Sistem Presensi, Billing ISP, Cloudmin, Wadesk Omnichannel, APK MyUpaz, dan Tele Web Bot."
-  />
-  <meta property="og:title" content="azzsyf — Full-Stack Web Developer & AI Builder" />
-  <meta
-    property="og:description"
-    content="Portofolio azzsyf: Pengalaman membangun sistem ISP PT Dimensi Jaringan Bersinar / Upaznet (Presensi, Billing, Cloudmin, Wadesk, APK MyUpaz) serta proyek open-source & AI."
-  />
-  <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <!-- Ambient Background -->
-  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
-  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>azzsyf — Full-Stack Web Developer & AI Builder | ZADEV.ID</title>
+    <meta
+      name="description"
+      content="Portofolio resmi azzsyf (ZADEV.ID) — Full-Stack Web Developer di PT Dimensi Jaringan Bersinar (Upaznet) & AI Builder. Sistem Presensi, Billing ISP, Cloudmin, Wadesk Omnichannel, APK MyUpaz, dan Tele Web Bot."
+    />
+    <meta
+      property="og:title"
+      content="azzsyf — Full-Stack Web Developer & AI Builder"
+    />
+    <meta
+      property="og:description"
+      content="Portofolio azzsyf: Pengalaman membangun sistem ISP PT Dimensi Jaringan Bersinar / Upaznet (Presensi, Billing, Cloudmin, Wadesk, APK MyUpaz) serta proyek open-source & AI."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Ambient Background -->
+    <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
 
-  <!-- Navbar -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="azzsyf home">
-        <span class="brand-mark">Z</span>
-        <span class="brand-text">azzsyf<span class="brand-dot">.</span></span>
-      </a>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="azzsyf home">
+          <span class="brand-mark">Z</span>
+          <span class="brand-text">azzsyf<span class="brand-dot">.</span></span>
+        </a>
 
-      <nav class="nav-links" aria-label="Navigasi utama">
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a href="#about" data-i18n="nav.about">Tentang</a>
+          <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
+          <a href="#projects" data-i18n="nav.projects">Proyek</a>
+          <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+          <a href="#contact" data-i18n="nav.contact">Kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn lang-btn"
+            id="langToggle"
+            type="button"
+            aria-label="Ganti bahasa"
+            title="Switch Language"
+          >
+            <span id="langLabel">ID</span>
+          </button>
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            type="button"
+            aria-label="Ganti tema"
+            title="Toggle Theme"
+          >
+            <svg
+              class="icon-sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+              ></path>
+            </svg>
+            <svg
+              class="icon-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <a
+            href="https://github.com/azzsyf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-outline nav-gh"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+              />
+            </svg>
+            <span>@azzsyf</span>
+          </a>
+          <button
+            class="icon-btn menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Buka menu"
+            aria-expanded="false"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
         <a href="#about" data-i18n="nav.about">Tentang</a>
         <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
         <a href="#projects" data-i18n="nav.projects">Proyek</a>
         <a href="#skills" data-i18n="nav.skills">Keahlian</a>
         <a href="#contact" data-i18n="nav.contact">Kontak</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button class="icon-btn lang-btn" id="langToggle" type="button" aria-label="Ganti bahasa" title="Switch Language">
-          <span id="langLabel">ID</span>
-        </button>
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema" title="Toggle Theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-        <a href="https://github.com/azzsyf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline nav-gh">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-          </svg>
-          <span>@azzsyf</span>
-        </a>
-        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
+        <a
+          href="https://github.com/azzsyf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-gh"
+          >GitHub @azzsyf ↗</a
+        >
       </div>
-    </div>
+    </header>
 
-    <!-- Mobile Drawer -->
-    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-      <a href="#about" data-i18n="nav.about">Tentang</a>
-      <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
-      <a href="#projects" data-i18n="nav.projects">Proyek</a>
-      <a href="#skills" data-i18n="nav.skills">Keahlian</a>
-      <a href="#contact" data-i18n="nav.contact">Kontak</a>
-      <a href="https://github.com/azzsyf" target="_blank" rel="noopener noreferrer" class="mobile-gh">GitHub @azzsyf ↗</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="status-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span data-i18n="hero.status">Tersedia untuk proyek &amp; kolaborasi</span>
-          </div>
-
-          <h1 class="hero-title">
-            <span data-i18n="hero.greeting">Halo, saya</span>
-            <span class="gradient-text">azzsyf</span>
-          </h1>
-
-          <p class="hero-subtitle" data-i18n="hero.role">
-            Full-Stack Web Developer di <strong>PT Dimensi Jaringan Bersinar (Upaznet)</strong> &amp; Pendiri <strong>ZADEV.ID</strong>
-          </p>
-
-          <p class="hero-desc" data-i18n="hero.desc">
-            Membangun ekosistem sistem produksi untuk perusahaan ISP — meliputi <strong>Presensi</strong>,
-            <strong>Billing</strong>, <strong>Cloudmin</strong>, <strong>Wadesk Omnichannel</strong>, dan
-            <strong>APK MyUpaz</strong> — serta produk web modern dan bot <strong>AI Telegram</strong> berbasis
-            <strong>Laravel</strong>, <strong>TypeScript</strong>, dan <strong>Vercel AI SDK</strong>.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">
-              <span data-i18n="hero.ctaPrimary">Lihat Proyek</span>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7"></path>
-              </svg>
-            </a>
-            <a href="https://github.com/azzsyf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-              </svg>
-              <span data-i18n="hero.ctaSecondary">Profil GitHub</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Profile Card -->
-        <aside class="profile-card reveal">
-          <div class="profile-card-glow" aria-hidden="true"></div>
-          <div class="profile-top">
-            <div class="avatar-ring">
-              <img
-                id="ghAvatar"
-                src="https://avatars.githubusercontent.com/u/122683711?v=4"
-                alt="Avatar GitHub azzsyf"
-                width="84"
-                height="84"
-                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-              />
-              <div class="avatar-fallback" aria-hidden="true">AZ</div>
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <div class="status-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.status"
+                >Tersedia untuk proyek &amp; kolaborasi</span
+              >
             </div>
-            <div class="profile-identity">
-              <span class="mono-tag">@azzsyf</span>
-              <h2>ZADEV.ID</h2>
-              <p data-i18n="profile.tagline">Web &amp; Digital Studio</p>
+
+            <h1 class="hero-title">
+              <span data-i18n="hero.greeting">Halo, saya</span>
+              <span class="gradient-text">azzsyf</span>
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="hero.role">
+              Full-Stack Web Developer di
+              <strong>PT Dimensi Jaringan Bersinar (Upaznet)</strong> &amp;
+              Pendiri <strong>ZADEV.ID</strong>
+            </p>
+
+            <p class="hero-desc" data-i18n="hero.desc">
+              Membangun ekosistem sistem produksi untuk perusahaan ISP —
+              meliputi <strong>Presensi</strong>, <strong>Billing</strong>,
+              <strong>Cloudmin</strong>, <strong>Wadesk Omnichannel</strong>,
+              dan <strong>APK MyUpaz</strong> — serta produk web modern dan bot
+              <strong>AI Telegram</strong> berbasis <strong>Laravel</strong>,
+              <strong>TypeScript</strong>, dan <strong>Vercel AI SDK</strong>.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">
+                <span data-i18n="hero.ctaPrimary">Lihat Proyek</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </a>
+              <a
+                href="https://github.com/azzsyf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+                  />
+                </svg>
+                <span data-i18n="hero.ctaSecondary">Profil GitHub</span>
+              </a>
             </div>
           </div>
 
-          <div class="code-snippet" aria-label="Developer summary">
-            <div class="code-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-              <span class="code-file">profile.ts</span>
+          <!-- Profile Card -->
+          <aside class="profile-card reveal">
+            <div class="profile-card-glow" aria-hidden="true"></div>
+            <div class="profile-top">
+              <div class="avatar-ring">
+                <img
+                  id="ghAvatar"
+                  src="https://avatars.githubusercontent.com/u/122683711?v=4"
+                  alt="Avatar GitHub azzsyf"
+                  width="84"
+                  height="84"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div class="avatar-fallback" aria-hidden="true">AZ</div>
+              </div>
+              <div class="profile-identity">
+                <span class="mono-tag">@azzsyf</span>
+                <h2>ZADEV.ID</h2>
+                <p data-i18n="profile.tagline">Web &amp; Digital Studio</p>
+              </div>
             </div>
-            <pre><code><span class="tok-kw">const</span> <span class="tok-id">developer</span> = {
+
+            <div class="code-snippet" aria-label="Developer summary">
+              <div class="code-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <span class="code-file">profile.ts</span>
+              </div>
+              <pre><code><span class="tok-kw">const</span> <span class="tok-id">developer</span> = {
   <span class="tok-prop">handle</span>: <span class="tok-str">"@azzsyf"</span>,
   <span class="tok-prop">company</span>: <span class="tok-str">"Upaznet (ISP)"</span>,
   <span class="tok-prop">studio</span>: <span class="tok-str">"ZADEV.ID"</span>,
   <span class="tok-prop">stack</span>: [<span class="tok-str">"Laravel"</span>, <span class="tok-str">"TypeScript"</span>, <span class="tok-str">"AI SDK"</span>]
 };</code></pre>
-          </div>
-
-          <div class="profile-stats">
-            <div class="stat-item">
-              <strong>8</strong>
-              <span data-i18n="stats.projects">Proyek</span>
-            </div>
-            <div class="stat-item">
-              <strong>5</strong>
-              <span data-i18n="stats.isp">Sistem ISP</span>
-            </div>
-            <div class="stat-item">
-              <strong id="statSince">2023</strong>
-              <span data-i18n="stats.since">GitHub Sejak</span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- About / Pillars Section -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="kicker" data-i18n="about.kicker">TENTANG SAYA</span>
-          <h2 class="section-title" data-i18n="about.title">Mengubah ide menjadi pengalaman web yang nyata</h2>
-          <p class="section-desc" data-i18n="about.desc">
-            Berfokus pada pengembangan website modern yang memadukan desain visual yang rapi,
-            performa cepat, dan otomasi berbasis AI.
-          </p>
-        </div>
-
-        <div class="pillars-grid">
-          <article class="pillar-card reveal">
-            <div class="pillar-icon icon-cyan" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"></path>
-                <circle cx="12" cy="12" r="2"></circle>
-              </svg>
-            </div>
-            <h3 data-i18n="about.p1Title">AI &amp; Otomasi Serverless</h3>
-            <p data-i18n="about.p1Desc">
-              Mengintegrasikan LLM (Gemini) lewat Vercel AI SDK, bot Telegram (grammY), dan webhook serverless
-              untuk otomatisasi pembuatan hingga deployment website langsung dari chat.
-            </p>
-          </article>
-
-          <article class="pillar-card reveal">
-            <div class="pillar-icon icon-indigo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="18" height="14" rx="2"></rect>
-                <path d="M8 21h8M12 18v3M7 9l3 3-3 3M13 15h4"></path>
-              </svg>
-            </div>
-            <h3 data-i18n="about.p2Title">Full-Stack Web &amp; Studio</h3>
-            <p data-i18n="about.p2Desc">
-              Membangun platform bisnis dan profil studio digital menggunakan Laravel, Blade, PHP, dan containerization
-              (Docker) yang siap dideploy ke cloud modern.
-            </p>
-          </article>
-
-          <article class="pillar-card reveal">
-            <div class="pillar-icon icon-rose" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path>
-                <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path>
-              </svg>
-            </div>
-            <h3 data-i18n="about.p3Title">Frontend &amp; Landing Page</h3>
-            <p data-i18n="about.p3Desc">
-              Merancang landing page UMKM, company profile, dan katalog produk modern dengan tipografi rapi,
-              tampilan responsif di semua perangkat, dan performa ringan.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="kicker" data-i18n="exp.kicker">PENGALAMAN KERJA</span>
-          <h2 class="section-title" data-i18n="exp.title">Membangun sistem inti di industri ISP</h2>
-        </div>
-
-        <article class="exp-card reveal">
-          <div class="exp-head">
-            <div>
-              <div class="exp-badges">
-                <span class="exp-period">Feb 2025 — <span data-i18n="exp.present">Sekarang</span></span>
-                <span class="exp-active-pill"><span class="pulse-dot"></span><span data-i18n="exp.current">Aktif</span></span>
-              </div>
-              <h3 data-i18n="exp.role">Full-Stack Web &amp; Application Developer</h3>
-              <p class="exp-company">PT Dimensi Jaringan Bersinar · <strong>Upaznet (ISP)</strong></p>
-            </div>
-          </div>
-
-          <p class="exp-summary" data-i18n="exp.summary">
-            Berperan aktif dalam pengembangan dan pemeliharaan ekosistem aplikasi internal maupun layanan pelanggan
-            perusahaan penyedia layanan internet (ISP) Upaznet — mencakup sistem operasional SDM, penagihan,
-            digitalisasi dokumen, omnichannel WhatsApp helpdesk, hingga aplikasi mobile pelanggan.
-          </p>
-
-          <ul class="exp-highlights">
-            <li data-i18n="exp.h1"><strong>Sistem Website Presensi</strong> — Manajemen kehadiran karyawan berbasis Laravel 12, Livewire 3, RBAC, Google OAuth &amp; Calendar, serta export PDF/Excel.</li>
-            <li data-i18n="exp.h2"><strong>Sistem Billing ISP</strong> — Pengelolaan tagihan, siklus pembayaran, dan administrasi pelanggan layanan internet.</li>
-            <li data-i18n="exp.h3"><strong>Cloudmin</strong> — Platform digitalisasi berkas &amp; manajemen arsip dokumen operasional perusahaan.</li>
-            <li data-i18n="exp.h4"><strong>Wadesk</strong> — Aplikasi web omnichannel untuk WhatsApp Helpdesk guna mempercepat penanganan tiket &amp; layanan pelanggan.</li>
-            <li data-i18n="exp.h5"><strong>APK MyUpaz</strong> — Aplikasi mobile pelanggan Upaznet untuk akses informasi layanan, tagihan, dan bantuan secara mandiri.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-header-row reveal">
-          <div>
-            <span class="kicker" data-i18n="projects.kicker">PROYEK PILIHAN</span>
-            <h2 class="section-title" data-i18n="projects.title">Karya Enterprise (ISP) &amp; Open-Source</h2>
-          </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek">
-            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">Semua</button>
-            <button class="filter-btn" type="button" data-filter="enterprise" role="tab" aria-selected="false" data-i18n="filter.enterprise">Enterprise (ISP)</button>
-            <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false" data-i18n="filter.ai">AI &amp; Bot</button>
-            <button class="filter-btn" type="button" data-filter="fullstack" role="tab" aria-selected="false" data-i18n="filter.fullstack">Full-Stack</button>
-            <button class="filter-btn" type="button" data-filter="frontend" role="tab" aria-selected="false" data-i18n="filter.frontend">Frontend</button>
-          </div>
-        </div>
-
-        <div class="projects-grid" id="projectsGrid">
-          <!-- Project 1: presensi (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise" data-repo="presensi">
-            <div class="project-preview preview-presensi preview-gallery" data-gallery="presensi">
-              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar Sistem Presensi">
-                <img
-                  src="assets/images/presensi-admin.png"
-                  alt="Sistem Presensi Upaznet — Dashboard Admin"
-                  class="gallery-img active"
-                  data-label-id="Dashboard Admin"
-                  data-label-en="Admin Dashboard"
-                  data-caption-id="Sistem Presensi — Dashboard Super Admin (Statistik Pegawai, Grafik Presensi &amp; Shift)"
-                  data-caption-en="Attendance System — Super Admin Dashboard (Employee Stats, Monthly Chart &amp; Shifts)"
-                />
-                <img
-                  src="assets/images/presensi-staff.png"
-                  alt="Sistem Presensi Upaznet — Live Attendance Staff"
-                  class="gallery-img"
-                  data-label-id="Live Attendance"
-                  data-label-en="Live Attendance"
-                  data-caption-id="Sistem Presensi — Dashboard Staff (Live Attendance, Jam Kerja &amp; Pengajuan)"
-                  data-caption-en="Attendance System — Staff Dashboard (Live Attendance, Work Schedule &amp; Requests)"
-                />
-                <span class="gallery-zoom-hint">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
-                  </svg>
-                  <span data-i18n="preview.zoom">Perbesar</span>
-                </span>
-              </div>
-
-              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
-              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
-
-              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview">
-                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard Admin">Admin</button>
-                <button class="gallery-dot" type="button" data-slide="1" aria-label="Live Attendance Staff">Staff</button>
-              </div>
-
-              <span class="featured-badge">Upaznet · Public</span>
             </div>
 
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-blade"></span>Laravel 12 / Livewire 3</span>
-                <span class="repo-date">2025 — 2026</span>
+            <div class="profile-stats">
+              <div class="stat-item">
+                <strong>8</strong>
+                <span data-i18n="stats.projects">Proyek</span>
               </div>
-              <h3>Sistem Presensi — Upaznet</h3>
-              <p data-i18n="proj.presensi">
-                Aplikasi manajemen presensi &amp; kehadiran untuk PT Dimensi Jaringan Bersinar menggunakan Laravel 12,
-                Livewire 3 + Volt, Spatie Permission (RBAC), Google OAuth &amp; Calendar, export PDF/Excel, AWS S3, Redis, serta Docker.
-              </p>
-              <div class="tag-list">
-                <span>Laravel 12</span>
-                <span>Livewire 3</span>
-                <span>Spatie RBAC</span>
-                <span>Google OAuth</span>
-                <span>Redis &amp; S3</span>
+              <div class="stat-item">
+                <strong>5</strong>
+                <span data-i18n="stats.isp">Sistem ISP</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/noc-upaznet/presensi" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                  <span data-i18n="projects.viewRepo">Lihat Repositori</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="presensi">
-                  <span data-i18n="projects.preview">Lihat Preview</span>
-                </button>
+              <div class="stat-item">
+                <strong id="statSince">2023</strong>
+                <span data-i18n="stats.since">GitHub Sejak</span>
               </div>
             </div>
-          </article>
-
-          <!-- Project 2: Wadesk (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise" data-repo="wadesk">
-            <div class="project-preview preview-wadesk preview-gallery" data-gallery="wadesk">
-              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar Wadesk Omnichannel">
-                <img
-                  src="assets/images/wadesk-dashboard.png"
-                  alt="Wadesk — Dashboard Ringkasan Semua Cabang"
-                  class="gallery-img active"
-                  data-label-id="Dashboard"
-                  data-label-en="Dashboard"
-                  data-caption-id="Wadesk — Dashboard Ringkasan Semua Cabang (Chat Masuk, SLA Respon &amp; Grafik Per Jam)"
-                  data-caption-en="Wadesk — All-Branch Summary Dashboard (Incoming Chats, Response SLA &amp; Hourly Chart)"
-                />
-                <img
-                  src="assets/images/wadesk-inbox.jpg"
-                  alt="Wadesk — Inbox WhatsApp Multi-Cabang"
-                  class="gallery-img"
-                  data-label-id="Inbox"
-                  data-label-en="Inbox"
-                  data-caption-id="Wadesk — Inbox Terpusat Multi-Cabang (UNB, UNR, UHO &amp; Filter Percakapan)"
-                  data-caption-en="Wadesk — Centralized Multi-Branch Inbox (UNB, UNR, UHO &amp; Chat Filters)"
-                />
-                <img
-                  src="assets/images/wadesk-ai-rules.png"
-                  alt="Wadesk — Pengaturan Aturan Balasan AI"
-                  class="gallery-img"
-                  data-label-id="AI Auto-Reply"
-                  data-label-en="AI Auto-Reply"
-                  data-caption-id="Wadesk — Pengaturan Aturan Balasan AI (Prioritas Template Helpdesk &amp; Uji Pesan)"
-                  data-caption-en="Wadesk — AI Auto-Reply Rules (Helpdesk Template Priority &amp; Message Testing)"
-                />
-                <span class="gallery-zoom-hint">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
-                  </svg>
-                  <span data-i18n="preview.zoom">Perbesar</span>
-                </span>
-              </div>
-
-              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
-              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
-
-              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview Wadesk">
-                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard">Dashboard</button>
-                <button class="gallery-dot" type="button" data-slide="1" aria-label="Inbox">Inbox</button>
-                <button class="gallery-dot" type="button" data-slide="2" aria-label="AI Auto-Reply">AI Rules</button>
-              </div>
-
-              <span class="featured-badge badge-private">Upaznet · Private</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-wa"></span>Omnichannel Web</span>
-                <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
-              </div>
-              <h3>Wadesk — WhatsApp Helpdesk</h3>
-              <p data-i18n="proj.wadesk">
-                Platform web omnichannel untuk WhatsApp Helpdesk perusahaan ISP Upaznet. Memungkinkan tim CS &amp; NOC
-                mengelola pesan pelanggan secara terpusat, kolaborasi multi-agent, dan eskalasi tiket gangguan lebih cepat.
-              </p>
-              <div class="tag-list">
-                <span>Omnichannel</span>
-                <span>WhatsApp Helpdesk</span>
-                <span>AI Auto-Reply</span>
-                <span>Multi-Agent</span>
-              </div>
-              <div class="project-links">
-                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="wadesk">
-                  <span data-i18n="projects.preview">Lihat Preview</span>
-                </button>
-                <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: Cloudmin (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise" data-repo="cloudmin">
-            <div class="project-preview preview-cloudmin preview-gallery" data-gallery="cloudmin">
-              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar Cloudmin">
-                <img
-                  src="assets/images/cloudmin-dashboard.png"
-                  alt="Cloudmin — Dashboard Admin"
-                  class="gallery-img active"
-                  data-label-id="Dashboard"
-                  data-label-en="Dashboard"
-                  data-caption-id="Cloudmin — Dashboard Admin (Ringkasan FPD, FPP, RAB, Tren Pengajuan &amp; Status Approval)"
-                  data-caption-en="Cloudmin — Admin Dashboard (FPD, FPP, RAB Summary, Submission Trends &amp; Approval Status)"
-                />
-                <img
-                  src="assets/images/cloudmin-monitoring.png"
-                  alt="Cloudmin — Monitoring Pengajuan"
-                  class="gallery-img"
-                  data-label-id="Monitoring"
-                  data-label-en="Monitoring"
-                  data-caption-id="Cloudmin — Monitoring Pengajuan (Daftar FPD/FPP/RAB, Filter Divisi &amp; Status Approval)"
-                  data-caption-en="Cloudmin — Submission Monitoring (FPD/FPP/RAB Tracking, Division &amp; Approval Filters)"
-                />
-                <span class="gallery-zoom-hint">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
-                  </svg>
-                  <span data-i18n="preview.zoom">Perbesar</span>
-                </span>
-              </div>
-
-              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
-              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
-
-              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview Cloudmin">
-                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard">Dashboard</button>
-                <button class="gallery-dot" type="button" data-slide="1" aria-label="Monitoring">Monitoring</button>
-              </div>
-
-              <span class="featured-badge badge-private">Upaznet · Private</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-ts"></span>Document Management</span>
-                <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
-              </div>
-              <h3>Cloudmin — Digitalisasi Berkas</h3>
-              <p data-i18n="proj.cloudmin">
-                Sistem digitalisasi berkas dan manajemen arsip elektronik untuk mendukung operasional tanpa kertas
-                di PT Dimensi Jaringan Bersinar, memudahkan pencarian, pengelompokan, dan kontrol akses dokumen.
-              </p>
-              <div class="tag-list">
-                <span>Digital Archive</span>
-                <span>FPD / FPP / RAB</span>
-                <span>Approval Flow</span>
-                <span>Stock &amp; Kasbon</span>
-              </div>
-              <div class="project-links">
-                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="cloudmin">
-                  <span data-i18n="projects.preview">Lihat Preview</span>
-                </button>
-                <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4: Billing ISP / CustPanel (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise" data-repo="custpanel">
-            <div class="project-preview preview-billing preview-gallery" data-gallery="custpanel">
-              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar CustPanel Billing ISP">
-                <img
-                  src="assets/images/custpanel-dashboard.png"
-                  alt="CustPanel — Dashboard Laporan Sales Marketing"
-                  class="gallery-img active"
-                  data-label-id="Dashboard"
-                  data-label-en="Dashboard"
-                  data-caption-id="CustPanel — Dashboard Laporan Sales Marketing (Total PSB, Grafik Penjualan &amp; Layanan)"
-                  data-caption-en="CustPanel — Sales Marketing Dashboard (Total PSB, Sales Chart &amp; Services)"
-                />
-                <img
-                  src="assets/images/custpanel-tagihan.png"
-                  alt="CustPanel — Manajemen Tagihan Pelanggan"
-                  class="gallery-img"
-                  data-label-id="Tagihan"
-                  data-label-en="Billing"
-                  data-caption-id="CustPanel — Tagihan Pelanggan (Status Pembayaran, Winpay QRIS &amp; Kirim WA Tagihan)"
-                  data-caption-en="CustPanel — Customer Billing (Payment Status, Winpay QRIS &amp; WhatsApp Billing)"
-                />
-                <img
-                  src="assets/images/custpanel-ftth.jpg"
-                  alt="CustPanel — Peta Jaringan FTTH &amp; Map Sales"
-                  class="gallery-img"
-                  data-label-id="Map FTTH"
-                  data-label-en="FTTH Map"
-                  data-caption-id="CustPanel — Peta Jaringan FTTH &amp; Map Sales (ODP, ODC, OTB &amp; Pencarian Koordinat)"
-                  data-caption-en="CustPanel — FTTH Network &amp; Sales Map (ODP, ODC, OTB &amp; Coordinate Lookup)"
-                />
-                <span class="gallery-zoom-hint">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
-                  </svg>
-                  <span data-i18n="preview.zoom">Perbesar</span>
-                </span>
-              </div>
-
-              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
-              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
-
-              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview CustPanel">
-                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard">Dashboard</button>
-                <button class="gallery-dot" type="button" data-slide="1" aria-label="Tagihan">Tagihan</button>
-                <button class="gallery-dot" type="button" data-slide="2" aria-label="Map FTTH">FTTH</button>
-              </div>
-
-              <span class="featured-badge badge-private">Upaznet · Private</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-php"></span>ISP Billing System</span>
-                <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
-              </div>
-              <h3>CustPanel — Sistem Billing ISP</h3>
-              <p data-i18n="proj.billing">
-                Sistem penagihan dan manajemen layanan pelanggan ISP untuk otomatisasi pembuatan invoice bulanan,
-                pemantauan status pembayaran, manajemen paket internet, dan pelaporan keuangan operasional.
-              </p>
-              <div class="tag-list">
-                <span>ISP Billing</span>
-                <span>Invoicing</span>
-                <span>Customer Panel</span>
-                <span>FTTH Map</span>
-              </div>
-              <div class="project-links">
-                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="custpanel">
-                  <span data-i18n="projects.preview">Lihat Preview</span>
-                </button>
-                <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 5: APK MyUpaz (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise">
-            <div class="project-preview preview-myupaz" aria-hidden="true">
-              <div class="mock-phone">
-                <div class="phone-notch"></div>
-                <div class="phone-brand">MyUpaz</div>
-                <div class="phone-card">
-                  <span>Status Layanan</span>
-                  <strong>● Aktif · Fiber</strong>
-                </div>
-                <div class="phone-pills">
-                  <span>Tagihan</span>
-                  <span>Bantuan</span>
-                </div>
-              </div>
-              <span class="featured-badge badge-private">Android · Private</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-wa"></span>Mobile App (APK)</span>
-                <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
-              </div>
-              <h3>APK MyUpaz — Aplikasi Pelanggan</h3>
-              <p data-i18n="proj.myupaz">
-                Aplikasi mobile pelanggan ISP Upaznet (APK Android) beserta layanan backend-nya untuk memudahkan
-                pelanggan memantau status koneksi internet, melihat &amp; membayar tagihan, serta mengajukan bantuan teknis.
-              </p>
-              <div class="tag-list">
-                <span>Android APK</span>
-                <span>Customer App</span>
-                <span>REST API</span>
-                <span>ISP Portal</span>
-              </div>
-              <div class="project-links">
-                <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 6: tele-web-bot -->
-          <article class="project-card reveal" data-category="ai" data-repo="tele-web-bot">
-            <div class="project-preview preview-telebot" aria-hidden="true">
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <span class="mock-title">@tele_web_bot</span>
-                </div>
-                <div class="mock-chat">
-                  <div class="chat-bubble user">/buat Landing page coffee shop tema dark</div>
-                  <div class="chat-bubble bot">
-                    <span class="bot-badge">Gemini AI</span> Generating HTML + Tailwind...<br />
-                    <span class="bot-ok">✓ Deployed to Vercel!</span>
-                  </div>
-                </div>
-              </div>
-              <span class="featured-badge">Featured</span>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-ts"></span>TypeScript</span>
-                <span class="repo-date" data-date-for="tele-web-bot">Des 2026</span>
-              </div>
-              <h3>Tele Web Bot</h3>
-              <p data-i18n="proj.telebot">
-                Bot Telegram berbasis AI untuk membuat website responsif langsung dari prompt chat menggunakan
-                Vercel AI SDK (Gemini), lengkap dengan fitur revisi (/revisi) dan auto-deploy 24 jam ke Vercel Serverless Webhook.
-              </p>
-              <div class="tag-list">
-                <span>TypeScript</span>
-                <span>Vercel AI SDK</span>
-                <span>Gemini</span>
-                <span>grammY</span>
-                <span>Vercel Blob</span>
-              </div>
-              <div class="project-links">
-                <a href="https://tele-web-bot-three.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                  <span data-i18n="projects.liveDemo">Live Demo</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/azzsyf/tele-web-bot" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
-                  <span data-i18n="projects.sourceCode">Kode Sumber</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 7: zadev -->
-          <article class="project-card reveal" data-category="fullstack" data-repo="zadev">
-            <div class="project-preview preview-zadev" aria-hidden="true">
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <span class="mock-title">zadev.id</span>
-                </div>
-                <div class="mock-zadev">
-                  <div class="mock-zadev-badge">ZADEV.ID STUDIO</div>
-                  <div class="mock-zadev-title">Web &amp; Digital Studio</div>
-                  <div class="mock-zadev-pills">
-                    <span>Website Bisnis</span>
-                    <span>Landing Page</span>
-                    <span>Branding</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-blade"></span>Laravel / Blade</span>
-                <span class="repo-date" data-date-for="zadev">Okt 2026</span>
-              </div>
-              <h3>ZADEV.ID — Web &amp; Digital Studio</h3>
-              <p data-i18n="proj.zadev">
-                Website agensi dan studio digital yang dibangun dengan Laravel &amp; Blade. Menampilkan layanan
-                pembuatan website bisnis, landing page, toko online, branding digital, serta konfigurasi Dockerfile untuk Vercel.
-              </p>
-              <div class="tag-list">
-                <span>Laravel</span>
-                <span>Blade</span>
-                <span>PHP</span>
-                <span>Dockerfile</span>
-                <span>CSS3</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/azzsyf/zadev" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                  <span data-i18n="projects.viewRepo">Lihat Repositori</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 8: majumapan -->
-          <article class="project-card reveal" data-category="frontend" data-repo="majumapan">
-            <div class="project-preview preview-bloom" aria-hidden="true">
-              <div class="mock-bloom">
-                <span class="bloom-kicker">FRESH BOUQUETS</span>
-                <div class="bloom-title">Bloom &amp; Petal</div>
-                <p class="bloom-sub">Buket bunga segar untuk setiap momen spesial</p>
-                <div class="bloom-swatches">
-                  <span></span><span></span><span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="lang-pill"><span class="lang-dot dot-html"></span>HTML / CSS</span>
-                <span class="repo-date" data-date-for="majumapan">Agu 2026</span>
-              </div>
-              <h3>Bloom &amp; Petal (MajuMapan)</h3>
-              <p data-i18n="proj.majumapan">
-                Landing page toko bunga modern untuk menampilkan katalog buket bunga segar untuk hadiah,
-                ulang tahun, wisuda, dan pernikahan dengan desain lembut yang responsif dan ringan.
-              </p>
-              <div class="tag-list">
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>Responsive UI</span>
-                <span>GitHub Pages</span>
-              </div>
-              <div class="project-links">
-                <a href="https://azzsyf.github.io/majumapan/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                  <span data-i18n="projects.liveDemo">Live Demo</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/azzsyf/majumapan" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
-                  <span data-i18n="projects.sourceCode">Kode Sumber</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills & Language Breakdown -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="kicker" data-i18n="skills.kicker">KEAHLIAN &amp; TEKNOLOGI</span>
-          <h2 class="section-title" data-i18n="skills.title">Tech stack yang digunakan di produksi</h2>
-        </div>
-
-        <div class="skills-layout">
-          <div class="skills-groups">
-            <div class="skill-box reveal">
-              <h3 data-i18n="skills.languages">Bahasa Pemrograman</h3>
-              <div class="chip-grid">
-                <span class="chip">TypeScript</span>
-                <span class="chip">PHP</span>
-                <span class="chip">HTML5</span>
-                <span class="chip">CSS3</span>
-                <span class="chip">JavaScript (ESNext)</span>
-              </div>
-            </div>
-
-            <div class="skill-box reveal">
-              <h3 data-i18n="skills.frameworks">Framework &amp; Library</h3>
-              <div class="chip-grid">
-                <span class="chip">Laravel 12</span>
-                <span class="chip">Livewire 3 &amp; Volt</span>
-                <span class="chip">Blade Template</span>
-                <span class="chip">Vercel AI SDK</span>
-                <span class="chip">Google Gemini API</span>
-                <span class="chip">grammY (Telegram)</span>
-                <span class="chip">Tailwind CSS</span>
-              </div>
-            </div>
-
-            <div class="skill-box reveal">
-              <h3 data-i18n="skills.infra">Cloud, Deploy &amp; Tools</h3>
-              <div class="chip-grid">
-                <span class="chip">Vercel Serverless</span>
-                <span class="chip">AWS S3 &amp; Redis</span>
-                <span class="chip">Docker</span>
-                <span class="chip">GitHub Pages</span>
-                <span class="chip">Git &amp; GitHub</span>
-                <span class="chip">REST &amp; Webhooks</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- GitHub Language Composition Card -->
-          <aside class="lang-card reveal">
-            <div class="lang-card-head">
-              <h3 data-i18n="skills.breakdownTitle">Distribusi Bahasa GitHub</h3>
-              <span class="mono-tag">4 repos</span>
-            </div>
-            <p class="lang-card-sub" data-i18n="skills.breakdownSub">
-              Berdasarkan total baris kode publik di repositori <code>github.com/azzsyf</code>.
-            </p>
-
-            <div class="lang-bar" role="img" aria-label="Blade 43%, TypeScript 23%, PHP 17%, HTML 16%">
-              <span class="bar-seg seg-blade" style="width: 43.1%"></span>
-              <span class="bar-seg seg-ts" style="width: 23.0%"></span>
-              <span class="bar-seg seg-php" style="width: 17.4%"></span>
-              <span class="bar-seg seg-html" style="width: 16.3%"></span>
-            </div>
-
-            <ul class="lang-legend">
-              <li>
-                <span class="legend-left"><span class="lang-dot dot-blade"></span>Blade (Laravel)</span>
-                <strong>43.1%</strong>
-              </li>
-              <li>
-                <span class="legend-left"><span class="lang-dot dot-ts"></span>TypeScript</span>
-                <strong>23.0%</strong>
-              </li>
-              <li>
-                <span class="legend-left"><span class="lang-dot dot-php"></span>PHP</span>
-                <strong>17.4%</strong>
-              </li>
-              <li>
-                <span class="legend-left"><span class="lang-dot dot-html"></span>HTML &amp; CSS</span>
-                <strong>16.5%</strong>
-              </li>
-            </ul>
           </aside>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Journey Timeline -->
-    <section class="section" id="timeline">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="kicker" data-i18n="timeline.kicker">PERJALANAN</span>
-          <h2 class="section-title" data-i18n="timeline.title">Jejak karya &amp; rilis terbaru</h2>
-        </div>
+      <!-- About / Pillars Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="kicker" data-i18n="about.kicker">TENTANG SAYA</span>
+            <h2 class="section-title" data-i18n="about.title">
+              Mengubah ide menjadi pengalaman web yang nyata
+            </h2>
+            <p class="section-desc" data-i18n="about.desc">
+              Berfokus pada pengembangan website modern yang memadukan desain
+              visual yang rapi, performa cepat, dan otomasi berbasis AI.
+            </p>
+          </div>
 
-        <ol class="timeline">
-          <li class="timeline-item reveal">
-            <span class="timeline-date">Feb 2025 — Now</span>
-            <div class="timeline-card">
-              <h3 data-i18n="timeline.t0Title">PT Dimensi Jaringan Bersinar (Upaznet ISP)</h3>
-              <p data-i18n="timeline.t0">
-                Terlibat dalam pengembangan ekosistem sistem ISP: website Presensi (Laravel 12 &amp; Livewire 3),
-                Billing ISP, Cloudmin (digitalisasi berkas), Wadesk (WhatsApp Omnichannel Helpdesk), dan APK MyUpaz.
+          <div class="pillars-grid">
+            <article class="pillar-card reveal">
+              <div class="pillar-icon icon-cyan" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"
+                  ></path>
+                  <circle cx="12" cy="12" r="2"></circle>
+                </svg>
+              </div>
+              <h3 data-i18n="about.p1Title">AI &amp; Otomasi Serverless</h3>
+              <p data-i18n="about.p1Desc">
+                Mengintegrasikan LLM (Gemini) lewat Vercel AI SDK, bot Telegram
+                (grammY), dan webhook serverless untuk otomatisasi pembuatan
+                hingga deployment website langsung dari chat.
               </p>
-            </div>
-          </li>
+            </article>
 
-          <li class="timeline-item reveal">
-            <span class="timeline-date">Des 2026</span>
-            <div class="timeline-card">
-              <h3>Tele Web Bot — AI Website Generator</h3>
-              <p data-i18n="timeline.t1">
-                Merilis bot Telegram TypeScript dengan Vercel AI SDK (Gemini) dan Vercel Serverless Webhook
-                yang mampu membuat dan men-deploy website otomatis langsung dari chat.
+            <article class="pillar-card reveal">
+              <div class="pillar-icon icon-indigo" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 18v3M7 9l3 3-3 3M13 15h4"></path>
+                </svg>
+              </div>
+              <h3 data-i18n="about.p2Title">Full-Stack Web &amp; Studio</h3>
+              <p data-i18n="about.p2Desc">
+                Membangun platform bisnis dan profil studio digital menggunakan
+                Laravel, Blade, PHP, dan containerization (Docker) yang siap
+                dideploy ke cloud modern.
               </p>
-            </div>
-          </li>
+            </article>
 
-          <li class="timeline-item reveal">
-            <span class="timeline-date">Okt 2026</span>
-            <div class="timeline-card">
-              <h3>ZADEV.ID — Web &amp; Digital Studio</h3>
-              <p data-i18n="timeline.t2">
-                Membangun platform studio digital berbasis Laravel &amp; Blade lengkap dengan konfigurasi Docker
-                untuk layanan pembuatan website bisnis dan branding.
+            <article class="pillar-card reveal">
+              <div class="pillar-icon icon-rose" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path>
+                  <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path>
+                </svg>
+              </div>
+              <h3 data-i18n="about.p3Title">Frontend &amp; Landing Page</h3>
+              <p data-i18n="about.p3Desc">
+                Merancang landing page UMKM, company profile, dan katalog produk
+                modern dengan tipografi rapi, tampilan responsif di semua
+                perangkat, dan performa ringan.
               </p>
-            </div>
-          </li>
-
-          <li class="timeline-item reveal">
-            <span class="timeline-date">Agu 2026</span>
-            <div class="timeline-card">
-              <h3 data-i18n="timeline.t3Title">Bloom &amp; Petal — Landing Page UMKM</h3>
-              <p data-i18n="timeline.t3">
-                Meluncurkan landing page toko bunga Bloom &amp; Petal dengan desain responsif yang ringan
-                dan di-publish secara live melalui GitHub Pages.
-              </p>
-            </div>
-          </li>
-
-          <li class="timeline-item reveal">
-            <span class="timeline-date">Jan 2023</span>
-            <div class="timeline-card">
-              <h3 data-i18n="timeline.t4Title">Bergabung di GitHub (@azzsyf)</h3>
-              <p data-i18n="timeline.t4">
-                Memulai perjalanan open-source dan eksplorasi pengembangan web modern di GitHub.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-card reveal">
-          <div class="contact-glow" aria-hidden="true"></div>
-          <span class="kicker" data-i18n="contact.kicker">MARI BERKOLABORASI</span>
-          <h2 class="section-title" data-i18n="contact.title">Punya ide website atau bot AI?</h2>
-          <p class="contact-desc" data-i18n="contact.desc">
-            Terbuka untuk pembuatan website bisnis, landing page, aplikasi Laravel, maupun integrasi AI &amp; bot otomatis.
-            Hubungi saya melalui GitHub atau email di bawah ini.
-          </p>
-
-          <div class="contact-actions">
-            <a href="https://github.com/azzsyf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-              </svg>
-              <span>github.com/azzsyf</span>
-            </a>
-
-            <a
-              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohammadazizsyafii@gmail.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
-                <path d="M3 7l9 6 9-6"></path>
-              </svg>
-              <span>mohammadazizsyafii@gmail.com</span>
-            </a>
+            </article>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> <strong>azzsyf</strong> · ZADEV.ID. <span data-i18n="footer.rights">Dibuat dengan kode yang bersih.</span></p>
-      <a href="#top" class="back-top" data-i18n="footer.top">Kembali ke atas ↑</a>
-    </div>
-  </footer>
+      <!-- Experience Section -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="kicker" data-i18n="exp.kicker">PENGALAMAN KERJA</span>
+            <h2 class="section-title" data-i18n="exp.title">
+              Membangun sistem internal di industri ISP
+            </h2>
+          </div>
 
-  <!-- Image Lightbox Modal -->
-  <div class="lightbox" id="imageLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Preview Gambar Proyek">
-    <div class="lightbox-backdrop" data-close-lightbox></div>
-    <div class="lightbox-dialog">
-      <div class="lightbox-header">
-        <div class="lightbox-meta">
-          <span class="lightbox-counter" id="lightboxCounter">1 / 2</span>
-          <p class="lightbox-caption" id="lightboxCaption"></p>
+          <article class="exp-card reveal">
+            <div class="exp-head">
+              <div>
+                <div class="exp-badges">
+                  <span class="exp-period"
+                    >Feb 2025 —
+                    <span data-i18n="exp.present">Sekarang</span></span
+                  >
+                  <span class="exp-active-pill"
+                    ><span class="pulse-dot"></span
+                    ><span data-i18n="exp.current">Aktif</span></span
+                  >
+                </div>
+                <h3 data-i18n="exp.role">
+                  Full-Stack Web &amp; Application Developer
+                </h3>
+                <p class="exp-company">
+                  PT Dimensi Jaringan Bersinar · <strong>Upaznet (ISP)</strong>
+                </p>
+              </div>
+            </div>
+
+            <p class="exp-summary" data-i18n="exp.summary">
+              Berperan aktif dalam pengembangan dan pemeliharaan ekosistem
+              aplikasi internal maupun layanan pelanggan perusahaan penyedia
+              layanan internet (ISP) Upaznet — mencakup sistem operasional SDM,
+              penagihan, digitalisasi dokumen, omnichannel WhatsApp helpdesk,
+              hingga aplikasi mobile pelanggan.
+            </p>
+
+            <ul class="exp-highlights">
+              <li data-i18n="exp.h1">
+                <strong>Sistem Website Presensi</strong> — Manajemen kehadiran
+                karyawan berbasis Laravel 12, Livewire 3, RBAC, Google OAuth
+                &amp; Calendar, serta export PDF/Excel.
+              </li>
+              <li data-i18n="exp.h2">
+                <strong>Sistem Billing ISP</strong> — Pengelolaan tagihan,
+                siklus pembayaran, dan administrasi pelanggan layanan internet.
+              </li>
+              <li data-i18n="exp.h3">
+                <strong>Cloudmin</strong> — Platform digitalisasi berkas &amp;
+                manajemen arsip dokumen operasional perusahaan.
+              </li>
+              <li data-i18n="exp.h4">
+                <strong>Wadesk</strong> — Aplikasi web omnichannel untuk
+                WhatsApp Helpdesk guna mempercepat penanganan tiket &amp;
+                layanan pelanggan.
+              </li>
+              <li data-i18n="exp.h5">
+                <strong>APK MyUpaz</strong> — Aplikasi mobile pelanggan Upaznet
+                untuk akses informasi layanan, tagihan, dan bantuan secara
+                mandiri.
+              </li>
+            </ul>
+          </article>
         </div>
-        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup preview">×</button>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="kicker" data-i18n="projects.kicker"
+                >PROYEK PILIHAN</span
+              >
+              <h2 class="section-title" data-i18n="projects.title">
+                Karya Enterprise (ISP) &amp; Open-Source
+              </h2>
+            </div>
+
+            <div
+              class="filter-bar"
+              role="tablist"
+              aria-label="Filter kategori proyek"
+            >
+              <button
+                class="filter-btn active"
+                type="button"
+                data-filter="all"
+                role="tab"
+                aria-selected="true"
+                data-i18n="filter.all"
+              >
+                Semua
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-filter="enterprise"
+                role="tab"
+                aria-selected="false"
+                data-i18n="filter.enterprise"
+              >
+                Enterprise (ISP)
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-filter="ai"
+                role="tab"
+                aria-selected="false"
+                data-i18n="filter.ai"
+              >
+                AI &amp; Bot
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-filter="fullstack"
+                role="tab"
+                aria-selected="false"
+                data-i18n="filter.fullstack"
+              >
+                Full-Stack
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-filter="frontend"
+                role="tab"
+                aria-selected="false"
+                data-i18n="filter.frontend"
+              >
+                Frontend
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Project 1: presensi (Upaznet) -->
+            <article
+              class="project-card reveal"
+              data-category="enterprise"
+              data-repo="presensi"
+            >
+              <div
+                class="project-preview preview-presensi preview-gallery"
+                data-gallery="presensi"
+              >
+                <div
+                  class="gallery-stage"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Buka preview gambar Sistem Presensi"
+                >
+                  <img
+                    src="assets/images/presensi-admin.png"
+                    alt="Sistem Presensi Upaznet — Dashboard Admin"
+                    class="gallery-img active"
+                    data-label-id="Dashboard Admin"
+                    data-label-en="Admin Dashboard"
+                    data-caption-id="Sistem Presensi — Dashboard Super Admin (Statistik Pegawai, Grafik Presensi &amp; Shift)"
+                    data-caption-en="Attendance System — Super Admin Dashboard (Employee Stats, Monthly Chart &amp; Shifts)"
+                  />
+                  <img
+                    src="assets/images/presensi-staff.png"
+                    alt="Sistem Presensi Upaznet — Live Attendance Staff"
+                    class="gallery-img"
+                    data-label-id="Live Attendance"
+                    data-label-en="Live Attendance"
+                    data-caption-id="Sistem Presensi — Dashboard Staff (Live Attendance, Jam Kerja &amp; Pengajuan)"
+                    data-caption-en="Attendance System — Staff Dashboard (Live Attendance, Work Schedule &amp; Requests)"
+                  />
+                  <span class="gallery-zoom-hint">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                    </svg>
+                    <span data-i18n="preview.zoom">Perbesar</span>
+                  </span>
+                </div>
+
+                <button
+                  class="gallery-nav gallery-prev"
+                  type="button"
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  class="gallery-nav gallery-next"
+                  type="button"
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+
+                <div
+                  class="gallery-dots"
+                  role="tablist"
+                  aria-label="Pilih gambar preview"
+                >
+                  <button
+                    class="gallery-dot active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Dashboard Admin"
+                  >
+                    Admin
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Live Attendance Staff"
+                  >
+                    Staff
+                  </button>
+                </div>
+
+                <span class="featured-badge">Upaznet · Public</span>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-blade"></span>Laravel 12 /
+                    Livewire 3</span
+                  >
+                  <span class="repo-date">2025 — 2026</span>
+                </div>
+                <h3>Sistem Presensi — Upaznet</h3>
+                <p data-i18n="proj.presensi">
+                  Aplikasi manajemen presensi &amp; kehadiran untuk PT Dimensi
+                  Jaringan Bersinar menggunakan Laravel 12, Livewire 3 + Volt,
+                  Spatie Permission (RBAC), Google OAuth &amp; Calendar, export
+                  PDF/Excel, AWS S3, Redis, serta Docker.
+                </p>
+                <div class="tag-list">
+                  <span>Laravel 12</span>
+                  <span>Livewire 3</span>
+                  <span>Spatie RBAC</span>
+                  <span>Google OAuth</span>
+                  <span>Redis &amp; S3</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/noc-upaznet/presensi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary"
+                  >
+                    <span data-i18n="projects.viewRepo">Lihat Repositori</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline open-preview-btn"
+                    data-open-gallery="presensi"
+                  >
+                    <span data-i18n="projects.preview">Lihat Preview</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Wadesk (Upaznet) -->
+            <article
+              class="project-card reveal"
+              data-category="enterprise"
+              data-repo="wadesk"
+            >
+              <div
+                class="project-preview preview-wadesk preview-gallery"
+                data-gallery="wadesk"
+              >
+                <div
+                  class="gallery-stage"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Buka preview gambar Wadesk Omnichannel"
+                >
+                  <img
+                    src="assets/images/wadesk-dashboard.png"
+                    alt="Wadesk — Dashboard Ringkasan Semua Cabang"
+                    class="gallery-img active"
+                    data-label-id="Dashboard"
+                    data-label-en="Dashboard"
+                    data-caption-id="Wadesk — Dashboard Ringkasan Semua Cabang (Chat Masuk, SLA Respon &amp; Grafik Per Jam)"
+                    data-caption-en="Wadesk — All-Branch Summary Dashboard (Incoming Chats, Response SLA &amp; Hourly Chart)"
+                  />
+                  <img
+                    src="assets/images/wadesk-inbox.jpg"
+                    alt="Wadesk — Inbox WhatsApp Multi-Cabang"
+                    class="gallery-img"
+                    data-label-id="Inbox"
+                    data-label-en="Inbox"
+                    data-caption-id="Wadesk — Inbox Terpusat Multi-Cabang (UNB, UNR, UHO &amp; Filter Percakapan)"
+                    data-caption-en="Wadesk — Centralized Multi-Branch Inbox (UNB, UNR, UHO &amp; Chat Filters)"
+                  />
+                  <img
+                    src="assets/images/wadesk-ai-rules.png"
+                    alt="Wadesk — Pengaturan Aturan Balasan AI"
+                    class="gallery-img"
+                    data-label-id="AI Auto-Reply"
+                    data-label-en="AI Auto-Reply"
+                    data-caption-id="Wadesk — Pengaturan Aturan Balasan AI (Prioritas Template Helpdesk &amp; Uji Pesan)"
+                    data-caption-en="Wadesk — AI Auto-Reply Rules (Helpdesk Template Priority &amp; Message Testing)"
+                  />
+                  <span class="gallery-zoom-hint">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                    </svg>
+                    <span data-i18n="preview.zoom">Perbesar</span>
+                  </span>
+                </div>
+
+                <button
+                  class="gallery-nav gallery-prev"
+                  type="button"
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  class="gallery-nav gallery-next"
+                  type="button"
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+
+                <div
+                  class="gallery-dots"
+                  role="tablist"
+                  aria-label="Pilih gambar preview Wadesk"
+                >
+                  <button
+                    class="gallery-dot active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Dashboard"
+                  >
+                    Dashboard
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Inbox"
+                  >
+                    Inbox
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="2"
+                    aria-label="AI Auto-Reply"
+                  >
+                    AI Rules
+                  </button>
+                </div>
+
+                <span class="featured-badge badge-private"
+                  >Upaznet · Private</span
+                >
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-wa"></span>Omnichannel Web</span
+                  >
+                  <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
+                </div>
+                <h3>Wadesk — WhatsApp Helpdesk</h3>
+                <p data-i18n="proj.wadesk">
+                  Platform web omnichannel untuk WhatsApp Helpdesk perusahaan
+                  ISP Upaznet. Memungkinkan tim CS &amp; NOC mengelola pesan
+                  pelanggan secara terpusat, kolaborasi multi-agent, dan
+                  eskalasi tiket gangguan lebih cepat.
+                </p>
+                <div class="tag-list">
+                  <span>Omnichannel</span>
+                  <span>WhatsApp Helpdesk</span>
+                  <span>AI Auto-Reply</span>
+                  <span>Multi-Agent</span>
+                </div>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline open-preview-btn"
+                    data-open-gallery="wadesk"
+                  >
+                    <span data-i18n="projects.preview">Lihat Preview</span>
+                  </button>
+                  <span class="private-pill" data-i18n="projects.privateBadge"
+                    >🔒 Internal ISP · Private Repo</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Cloudmin (Upaznet) -->
+            <article
+              class="project-card reveal"
+              data-category="enterprise"
+              data-repo="cloudmin"
+            >
+              <div
+                class="project-preview preview-cloudmin preview-gallery"
+                data-gallery="cloudmin"
+              >
+                <div
+                  class="gallery-stage"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Buka preview gambar Cloudmin"
+                >
+                  <img
+                    src="assets/images/cloudmin-dashboard.png"
+                    alt="Cloudmin — Dashboard Admin"
+                    class="gallery-img active"
+                    data-label-id="Dashboard"
+                    data-label-en="Dashboard"
+                    data-caption-id="Cloudmin — Dashboard Admin (Ringkasan FPD, FPP, RAB, Tren Pengajuan &amp; Status Approval)"
+                    data-caption-en="Cloudmin — Admin Dashboard (FPD, FPP, RAB Summary, Submission Trends &amp; Approval Status)"
+                  />
+                  <img
+                    src="assets/images/cloudmin-monitoring.png"
+                    alt="Cloudmin — Monitoring Pengajuan"
+                    class="gallery-img"
+                    data-label-id="Monitoring"
+                    data-label-en="Monitoring"
+                    data-caption-id="Cloudmin — Monitoring Pengajuan (Daftar FPD/FPP/RAB, Filter Divisi &amp; Status Approval)"
+                    data-caption-en="Cloudmin — Submission Monitoring (FPD/FPP/RAB Tracking, Division &amp; Approval Filters)"
+                  />
+                  <span class="gallery-zoom-hint">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                    </svg>
+                    <span data-i18n="preview.zoom">Perbesar</span>
+                  </span>
+                </div>
+
+                <button
+                  class="gallery-nav gallery-prev"
+                  type="button"
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  class="gallery-nav gallery-next"
+                  type="button"
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+
+                <div
+                  class="gallery-dots"
+                  role="tablist"
+                  aria-label="Pilih gambar preview Cloudmin"
+                >
+                  <button
+                    class="gallery-dot active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Dashboard"
+                  >
+                    Dashboard
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Monitoring"
+                  >
+                    Monitoring
+                  </button>
+                </div>
+
+                <span class="featured-badge badge-private"
+                  >Upaznet · Private</span
+                >
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-ts"></span>Document
+                    Management</span
+                  >
+                  <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
+                </div>
+                <h3>Cloudmin — Digitalisasi Berkas</h3>
+                <p data-i18n="proj.cloudmin">
+                  Sistem digitalisasi berkas dan manajemen arsip elektronik
+                  untuk mendukung operasional tanpa kertas di PT Dimensi
+                  Jaringan Bersinar, memudahkan pencarian, pengelompokan, dan
+                  kontrol akses dokumen.
+                </p>
+                <div class="tag-list">
+                  <span>Digital Archive</span>
+                  <span>FPD / FPP / RAB</span>
+                  <span>Approval Flow</span>
+                  <span>Stock &amp; Kasbon</span>
+                </div>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline open-preview-btn"
+                    data-open-gallery="cloudmin"
+                  >
+                    <span data-i18n="projects.preview">Lihat Preview</span>
+                  </button>
+                  <span class="private-pill" data-i18n="projects.privateBadge"
+                    >🔒 Internal ISP · Private Repo</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Billing ISP / CustPanel (Upaznet) -->
+            <article
+              class="project-card reveal"
+              data-category="enterprise"
+              data-repo="custpanel"
+            >
+              <div
+                class="project-preview preview-billing preview-gallery"
+                data-gallery="custpanel"
+              >
+                <div
+                  class="gallery-stage"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Buka preview gambar CustPanel Billing ISP"
+                >
+                  <img
+                    src="assets/images/custpanel-dashboard.png"
+                    alt="CustPanel — Dashboard Laporan Sales Marketing"
+                    class="gallery-img active"
+                    data-label-id="Dashboard"
+                    data-label-en="Dashboard"
+                    data-caption-id="CustPanel — Dashboard Laporan Sales Marketing (Total PSB, Grafik Penjualan &amp; Layanan)"
+                    data-caption-en="CustPanel — Sales Marketing Dashboard (Total PSB, Sales Chart &amp; Services)"
+                  />
+                  <img
+                    src="assets/images/custpanel-tagihan.png"
+                    alt="CustPanel — Manajemen Tagihan Pelanggan"
+                    class="gallery-img"
+                    data-label-id="Tagihan"
+                    data-label-en="Billing"
+                    data-caption-id="CustPanel — Tagihan Pelanggan (Status Pembayaran, Winpay QRIS &amp; Kirim WA Tagihan)"
+                    data-caption-en="CustPanel — Customer Billing (Payment Status, Winpay QRIS &amp; WhatsApp Billing)"
+                  />
+                  <img
+                    src="assets/images/custpanel-ftth.jpg"
+                    alt="CustPanel — Peta Jaringan FTTH &amp; Map Sales"
+                    class="gallery-img"
+                    data-label-id="Map FTTH"
+                    data-label-en="FTTH Map"
+                    data-caption-id="CustPanel — Peta Jaringan FTTH &amp; Map Sales (ODP, ODC, OTB &amp; Pencarian Koordinat)"
+                    data-caption-en="CustPanel — FTTH Network &amp; Sales Map (ODP, ODC, OTB &amp; Coordinate Lookup)"
+                  />
+                  <span class="gallery-zoom-hint">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                    </svg>
+                    <span data-i18n="preview.zoom">Perbesar</span>
+                  </span>
+                </div>
+
+                <button
+                  class="gallery-nav gallery-prev"
+                  type="button"
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  class="gallery-nav gallery-next"
+                  type="button"
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+
+                <div
+                  class="gallery-dots"
+                  role="tablist"
+                  aria-label="Pilih gambar preview CustPanel"
+                >
+                  <button
+                    class="gallery-dot active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Dashboard"
+                  >
+                    Dashboard
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Tagihan"
+                  >
+                    Tagihan
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="2"
+                    aria-label="Map FTTH"
+                  >
+                    FTTH
+                  </button>
+                </div>
+
+                <span class="featured-badge badge-private"
+                  >Upaznet · Private</span
+                >
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-php"></span>ISP Billing
+                    System</span
+                  >
+                  <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
+                </div>
+                <h3>CustPanel — Sistem Billing ISP</h3>
+                <p data-i18n="proj.billing">
+                  Sistem penagihan dan manajemen layanan pelanggan ISP untuk
+                  otomatisasi pembuatan invoice bulanan, pemantauan status
+                  pembayaran, manajemen paket internet, dan pelaporan keuangan
+                  operasional.
+                </p>
+                <div class="tag-list">
+                  <span>ISP Billing</span>
+                  <span>Invoicing</span>
+                  <span>Customer Panel</span>
+                  <span>FTTH Map</span>
+                </div>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline open-preview-btn"
+                    data-open-gallery="custpanel"
+                  >
+                    <span data-i18n="projects.preview">Lihat Preview</span>
+                  </button>
+                  <span class="private-pill" data-i18n="projects.privateBadge"
+                    >🔒 Internal ISP · Private Repo</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5: APK MyUpaz (Upaznet) -->
+            <article class="project-card reveal" data-category="enterprise">
+              <div class="project-preview preview-myupaz" aria-hidden="true">
+                <div class="mock-phone">
+                  <div class="phone-notch"></div>
+                  <div class="phone-brand">MyUpaz</div>
+                  <div class="phone-card">
+                    <span>Status Layanan</span>
+                    <strong>● Aktif · Fiber</strong>
+                  </div>
+                  <div class="phone-pills">
+                    <span>Tagihan</span>
+                    <span>Bantuan</span>
+                  </div>
+                </div>
+                <span class="featured-badge badge-private"
+                  >Android · Private</span
+                >
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-wa"></span>Mobile App (APK)</span
+                  >
+                  <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
+                </div>
+                <h3>APK MyUpaz — Aplikasi Pelanggan</h3>
+                <p data-i18n="proj.myupaz">
+                  Aplikasi mobile pelanggan ISP Upaznet (APK Android) beserta
+                  layanan backend-nya untuk memudahkan pelanggan memantau status
+                  koneksi internet, melihat &amp; membayar tagihan, serta
+                  mengajukan bantuan teknis.
+                </p>
+                <div class="tag-list">
+                  <span>Android APK</span>
+                  <span>Customer App</span>
+                  <span>REST API</span>
+                  <span>ISP Portal</span>
+                </div>
+                <div class="project-links">
+                  <span class="private-pill" data-i18n="projects.privateBadge"
+                    >🔒 Internal ISP · Private Repo</span
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6: tele-web-bot -->
+            <article
+              class="project-card reveal"
+              data-category="ai"
+              data-repo="tele-web-bot"
+            >
+              <div class="project-preview preview-telebot" aria-hidden="true">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                    <span class="mock-title">@tele_web_bot</span>
+                  </div>
+                  <div class="mock-chat">
+                    <div class="chat-bubble user">
+                      /buat Landing page coffee shop tema dark
+                    </div>
+                    <div class="chat-bubble bot">
+                      <span class="bot-badge">Gemini AI</span> Generating HTML +
+                      Tailwind...<br />
+                      <span class="bot-ok">✓ Deployed to Vercel!</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="featured-badge">Featured</span>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-ts"></span>TypeScript</span
+                  >
+                  <span class="repo-date" data-date-for="tele-web-bot"
+                    >Des 2026</span
+                  >
+                </div>
+                <h3>Tele Web Bot</h3>
+                <p data-i18n="proj.telebot">
+                  Bot Telegram berbasis AI untuk membuat website responsif
+                  langsung dari prompt chat menggunakan Vercel AI SDK (Gemini),
+                  lengkap dengan fitur revisi (/revisi) dan auto-deploy 24 jam
+                  ke Vercel Serverless Webhook.
+                </p>
+                <div class="tag-list">
+                  <span>TypeScript</span>
+                  <span>Vercel AI SDK</span>
+                  <span>Gemini</span>
+                  <span>grammY</span>
+                  <span>Vercel Blob</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://tele-web-bot-three.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary"
+                  >
+                    <span data-i18n="projects.liveDemo">Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    href="https://github.com/azzsyf/tele-web-bot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-outline"
+                  >
+                    <span data-i18n="projects.sourceCode">Kode Sumber</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 7: zadev -->
+            <article
+              class="project-card reveal"
+              data-category="fullstack"
+              data-repo="zadev"
+            >
+              <div class="project-preview preview-zadev" aria-hidden="true">
+                <div class="mock-window">
+                  <div class="mock-bar">
+                    <span></span><span></span><span></span>
+                    <span class="mock-title">zadev.id</span>
+                  </div>
+                  <div class="mock-zadev">
+                    <div class="mock-zadev-badge">ZADEV.ID STUDIO</div>
+                    <div class="mock-zadev-title">Web &amp; Digital Studio</div>
+                    <div class="mock-zadev-pills">
+                      <span>Website Bisnis</span>
+                      <span>Landing Page</span>
+                      <span>Branding</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-blade"></span>Laravel /
+                    Blade</span
+                  >
+                  <span class="repo-date" data-date-for="zadev">Okt 2026</span>
+                </div>
+                <h3>ZADEV.ID — Web &amp; Digital Studio</h3>
+                <p data-i18n="proj.zadev">
+                  Website agensi dan studio digital yang dibangun dengan Laravel
+                  &amp; Blade. Menampilkan layanan pembuatan website bisnis,
+                  landing page, toko online, branding digital, serta konfigurasi
+                  Dockerfile untuk Vercel.
+                </p>
+                <div class="tag-list">
+                  <span>Laravel</span>
+                  <span>Blade</span>
+                  <span>PHP</span>
+                  <span>Dockerfile</span>
+                  <span>CSS3</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/azzsyf/zadev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary"
+                  >
+                    <span data-i18n="projects.viewRepo">Lihat Repositori</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 8: majumapan -->
+            <article
+              class="project-card reveal"
+              data-category="frontend"
+              data-repo="majumapan"
+            >
+              <div class="project-preview preview-bloom" aria-hidden="true">
+                <div class="mock-bloom">
+                  <span class="bloom-kicker">FRESH BOUQUETS</span>
+                  <div class="bloom-title">Bloom &amp; Petal</div>
+                  <p class="bloom-sub">
+                    Buket bunga segar untuk setiap momen spesial
+                  </p>
+                  <div class="bloom-swatches">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-html"></span>HTML / CSS</span
+                  >
+                  <span class="repo-date" data-date-for="majumapan"
+                    >Agu 2026</span
+                  >
+                </div>
+                <h3>Bloom &amp; Petal (MajuMapan)</h3>
+                <p data-i18n="proj.majumapan">
+                  Landing page toko bunga modern untuk menampilkan katalog buket
+                  bunga segar untuk hadiah, ulang tahun, wisuda, dan pernikahan
+                  dengan desain lembut yang responsif dan ringan.
+                </p>
+                <div class="tag-list">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>Responsive UI</span>
+                  <span>GitHub Pages</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://azzsyf.github.io/majumapan/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary"
+                  >
+                    <span data-i18n="projects.liveDemo">Live Demo</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    href="https://github.com/azzsyf/majumapan"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-sm btn-outline"
+                  >
+                    <span data-i18n="projects.sourceCode">Kode Sumber</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Language Breakdown -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="kicker" data-i18n="skills.kicker"
+              >KEAHLIAN &amp; TEKNOLOGI</span
+            >
+            <h2 class="section-title" data-i18n="skills.title">
+              Tech stack yang digunakan di produksi
+            </h2>
+          </div>
+
+          <div class="skills-layout">
+            <div class="skills-groups">
+              <div class="skill-box reveal">
+                <h3 data-i18n="skills.languages">Bahasa Pemrograman</h3>
+                <div class="chip-grid">
+                  <span class="chip">TypeScript</span>
+                  <span class="chip">PHP</span>
+                  <span class="chip">HTML5</span>
+                  <span class="chip">CSS3</span>
+                  <span class="chip">JavaScript (ESNext)</span>
+                </div>
+              </div>
+
+              <div class="skill-box reveal">
+                <h3 data-i18n="skills.frameworks">Framework &amp; Library</h3>
+                <div class="chip-grid">
+                  <span class="chip">Laravel 12</span>
+                  <span class="chip">Livewire 3 &amp; Volt</span>
+                  <span class="chip">Blade Template</span>
+                  <span class="chip">Vercel AI SDK</span>
+                  <span class="chip">Google Gemini API</span>
+                  <span class="chip">grammY (Telegram)</span>
+                  <span class="chip">Tailwind CSS</span>
+                </div>
+              </div>
+
+              <div class="skill-box reveal">
+                <h3 data-i18n="skills.infra">Cloud, Deploy &amp; Tools</h3>
+                <div class="chip-grid">
+                  <span class="chip">Vercel Serverless</span>
+                  <span class="chip">AWS S3 &amp; Redis</span>
+                  <span class="chip">Docker</span>
+                  <span class="chip">GitHub Pages</span>
+                  <span class="chip">Git &amp; GitHub</span>
+                  <span class="chip">REST &amp; Webhooks</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- GitHub Language Composition Card -->
+            <aside class="lang-card reveal">
+              <div class="lang-card-head">
+                <h3 data-i18n="skills.breakdownTitle">
+                  Distribusi Bahasa GitHub
+                </h3>
+                <span class="mono-tag">4 repos</span>
+              </div>
+              <p class="lang-card-sub" data-i18n="skills.breakdownSub">
+                Berdasarkan total baris kode publik di repositori
+                <code>github.com/azzsyf</code>.
+              </p>
+
+              <div
+                class="lang-bar"
+                role="img"
+                aria-label="Blade 43%, TypeScript 23%, PHP 17%, HTML 16%"
+              >
+                <span class="bar-seg seg-blade" style="width: 43.1%"></span>
+                <span class="bar-seg seg-ts" style="width: 23%"></span>
+                <span class="bar-seg seg-php" style="width: 17.4%"></span>
+                <span class="bar-seg seg-html" style="width: 16.3%"></span>
+              </div>
+
+              <ul class="lang-legend">
+                <li>
+                  <span class="legend-left"
+                    ><span class="lang-dot dot-blade"></span>Blade
+                    (Laravel)</span
+                  >
+                  <strong>43.1%</strong>
+                </li>
+                <li>
+                  <span class="legend-left"
+                    ><span class="lang-dot dot-ts"></span>TypeScript</span
+                  >
+                  <strong>23.0%</strong>
+                </li>
+                <li>
+                  <span class="legend-left"
+                    ><span class="lang-dot dot-php"></span>PHP</span
+                  >
+                  <strong>17.4%</strong>
+                </li>
+                <li>
+                  <span class="legend-left"
+                    ><span class="lang-dot dot-html"></span>HTML &amp; CSS</span
+                  >
+                  <strong>16.5%</strong>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journey Timeline -->
+      <section class="section" id="timeline">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="kicker" data-i18n="timeline.kicker">PERJALANAN</span>
+            <h2 class="section-title" data-i18n="timeline.title">
+              Jejak karya &amp; rilis terbaru
+            </h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <span class="timeline-date">Feb 2025 — Now</span>
+              <div class="timeline-card">
+                <h3 data-i18n="timeline.t0Title">
+                  PT Dimensi Jaringan Bersinar (Upaznet ISP)
+                </h3>
+                <p data-i18n="timeline.t0Intro">
+                  Terlibat dalam pengembangan ekosistem sistem ISP Upaznet:
+                </p>
+                <ul class="timeline-points">
+                  <li data-i18n="timeline.t0p1">
+                    <strong>Sistem Presensi</strong> — Manajemen kehadiran
+                    karyawan berbasis Laravel 12, Livewire 3, RBAC, Google OAuth
+                    &amp; Calendar, serta export PDF/Excel.
+                  </li>
+                  <li data-i18n="timeline.t0p2">
+                    <strong>CustPanel (Billing ISP)</strong> — Sistem penagihan
+                    bulanan, manajemen pelanggan, pembayaran Winpay QRIS, dan
+                    peta jaringan FTTH. berbasis Laravel, Livewire, RBAC,
+                    Mysql, Leaflet.js, export PDF/Excel, serta integrasi
+                    WhatsApp API untuk pengiriman tagihan otomatis.
+                  </li>
+                  <li data-i18n="timeline.t0p3">
+                    <strong>Cloudmin</strong> — Digitalisasi berkas operasional,
+                    pengajuan FPD/FPP/RAB, alur approval, serta monitoring
+                    kasbon &amp; stok. berbasis Laravel, RBAC,
+                    Mysql dan integrasi WhatsApp API untuk notifikasi. FE
+                    menggunakan Vue.js.
+                  </li>
+                  <li data-i18n="timeline.t0p4">
+                    <strong>Wadesk</strong> — Web omnichannel WhatsApp Helpdesk
+                    multi-cabang lengkap dengan aturan balasan otomatis berbasis
+                    AI.
+                  </li>
+                  <li data-i18n="timeline.t0p5">
+                    <strong>APK MyUpaz</strong> — Aplikasi mobile pelanggan
+                    untuk memantau status layanan internet, tagihan, dan bantuan
+                    teknis.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-date">Des 2026</span>
+              <div class="timeline-card">
+                <h3>Tele Web Bot — AI Website Generator</h3>
+                <p data-i18n="timeline.t1">
+                  Merilis bot Telegram TypeScript dengan Vercel AI SDK (Gemini)
+                  dan Vercel Serverless Webhook yang mampu membuat dan
+                  men-deploy website otomatis langsung dari chat.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-date">Okt 2026</span>
+              <div class="timeline-card">
+                <h3>ZADEV.ID — Web &amp; Digital Studio</h3>
+                <p data-i18n="timeline.t2">
+                  Membangun platform studio digital berbasis Laravel &amp; Blade
+                  lengkap dengan konfigurasi Docker untuk layanan pembuatan
+                  website bisnis dan branding.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-date">Agu 2026</span>
+              <div class="timeline-card">
+                <h3 data-i18n="timeline.t3Title">
+                  Bloom &amp; Petal — Landing Page UMKM
+                </h3>
+                <p data-i18n="timeline.t3">
+                  Meluncurkan landing page toko bunga Bloom &amp; Petal dengan
+                  desain responsif yang ringan dan di-publish secara live
+                  melalui GitHub Pages.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-date">Jan 2023</span>
+              <div class="timeline-card">
+                <h3 data-i18n="timeline.t4Title">
+                  Bergabung di GitHub (@azzsyf)
+                </h3>
+                <p data-i18n="timeline.t4">
+                  Memulai perjalanan open-source dan eksplorasi pengembangan web
+                  modern di GitHub.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <span class="kicker" data-i18n="contact.kicker"
+              >MARI BERKOLABORASI</span
+            >
+            <h2 class="section-title" data-i18n="contact.title">
+              Punya ide website atau bot AI?
+            </h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Terbuka untuk pembuatan website bisnis, landing page, aplikasi
+              Laravel, maupun integrasi AI &amp; bot otomatis. Hubungi saya
+              melalui GitHub atau email di bawah ini.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                href="https://github.com/azzsyf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+                  />
+                </svg>
+                <span>github.com/azzsyf</span>
+              </a>
+
+              <a
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohammadazizsyafii@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="M3 7l9 6 9-6"></path>
+                </svg>
+                <span>mohammadazizsyafii@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          © <span id="year">2026</span> <strong>azzsyf</strong> · ZADEV.ID.
+          <span data-i18n="footer.rights">Dibuat dengan kode yang bersih.</span>
+        </p>
+        <a href="#top" class="back-top" data-i18n="footer.top"
+          >Kembali ke atas ↑</a
+        >
       </div>
-      <div class="lightbox-stage">
-        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Gambar sebelumnya">‹</button>
-        <img src="" alt="" id="lightboxImg" />
-        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Gambar berikutnya">›</button>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div
+      class="lightbox"
+      id="imageLightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Preview Gambar Proyek"
+    >
+      <div class="lightbox-backdrop" data-close-lightbox></div>
+      <div class="lightbox-dialog">
+        <div class="lightbox-header">
+          <div class="lightbox-meta">
+            <span class="lightbox-counter" id="lightboxCounter">1 / 2</span>
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+          </div>
+          <button
+            type="button"
+            class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Tutup preview"
+          >
+            ×
+          </button>
+        </div>
+        <div class="lightbox-stage">
+          <button
+            type="button"
+            class="lightbox-nav lightbox-prev"
+            id="lightboxPrev"
+            aria-label="Gambar sebelumnya"
+          >
+            ‹
+          </button>
+          <img src="" alt="" id="lightboxImg" />
+          <button
+            type="button"
+            class="lightbox-nav lightbox-next"
+            id="lightboxNext"
+            aria-label="Gambar berikutnya"
+          >
+            ›
+          </button>
+        </div>
+        <div class="lightbox-thumbs" id="lightboxThumbs"></div>
       </div>
-      <div class="lightbox-thumbs" id="lightboxThumbs"></div>
     </div>
-  </div>
 
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>

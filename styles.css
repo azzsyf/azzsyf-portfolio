@@ -1859,6 +1859,35 @@ code, .mono-tag {
   color: var(--muted);
 }
 
+.timeline-points {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.timeline-points li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.timeline-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline-points li strong {
+  color: var(--text);
+}
+
 /* ==========================================================================
    Contact & Footer
    ========================================================================== */

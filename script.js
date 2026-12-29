@@ -92,8 +92,12 @@
       "timeline.kicker": "PERJALANAN",
       "timeline.title": "Jejak karya & rilis terbaru",
       "timeline.t0Title": "PT Dimensi Jaringan Bersinar (Upaznet ISP)",
-      "timeline.t0":
-        "Terlibat dalam pengembangan ekosistem sistem ISP: website Presensi (Laravel 12 & Livewire 3), Billing ISP, Cloudmin (digitalisasi berkas), Wadesk (WhatsApp Omnichannel Helpdesk), dan APK MyUpaz.",
+      "timeline.t0Intro": "Terlibat dalam pengembangan ekosistem sistem ISP Upaznet:",
+      "timeline.t0p1": "<strong>Sistem Presensi</strong> — Manajemen kehadiran karyawan berbasis Laravel 12, Livewire 3, RBAC, Google OAuth &amp; Calendar, serta export PDF/Excel.",
+      "timeline.t0p2": "<strong>CustPanel (Billing ISP)</strong> — Sistem penagihan bulanan, manajemen pelanggan, pembayaran Winpay QRIS, dan peta jaringan FTTH.",
+      "timeline.t0p3": "<strong>Cloudmin</strong> — Digitalisasi berkas operasional, pengajuan FPD/FPP/RAB, alur approval, serta monitoring kasbon &amp; stok.",
+      "timeline.t0p4": "<strong>Wadesk</strong> — Web omnichannel WhatsApp Helpdesk multi-cabang lengkap dengan aturan balasan otomatis berbasis AI.",
+      "timeline.t0p5": "<strong>APK MyUpaz</strong> — Aplikasi mobile pelanggan untuk memantau status layanan internet, tagihan, dan bantuan teknis.",
       "timeline.t1":
         "Merilis bot Telegram TypeScript dengan Vercel AI SDK (Gemini) dan Vercel Serverless Webhook yang mampu membuat dan men-deploy website otomatis langsung dari chat.",
       "timeline.t2":
@@ -193,8 +197,12 @@
       "timeline.kicker": "JOURNEY",
       "timeline.title": "Recent milestones & releases",
       "timeline.t0Title": "PT Dimensi Jaringan Bersinar (Upaznet ISP)",
-      "timeline.t0":
-        "Contributing to core ISP systems: Attendance web platform (Laravel 12 & Livewire 3), ISP Billing, Cloudmin (document digitization), Wadesk (WhatsApp Omnichannel Helpdesk), and MyUpaz customer APK.",
+      "timeline.t0Intro": "Contributing to the Upaznet ISP production ecosystem:",
+      "timeline.t0p1": "<strong>Attendance System</strong> — Employee attendance platform built with Laravel 12, Livewire 3, RBAC, Google OAuth &amp; Calendar, plus PDF/Excel exports.",
+      "timeline.t0p2": "<strong>CustPanel (ISP Billing)</strong> — Monthly invoicing, subscriber management, Winpay QRIS payments, and FTTH network mapping.",
+      "timeline.t0p3": "<strong>Cloudmin</strong> — Operational document digitization, FPD/FPP/RAB submissions, approval flows, plus cash advance &amp; stock monitoring.",
+      "timeline.t0p4": "<strong>Wadesk</strong> — Multi-branch WhatsApp Omnichannel Helpdesk web app with AI-powered auto-reply rules.",
+      "timeline.t0p5": "<strong>MyUpaz APK</strong> — Customer mobile app to check internet connection status, bills, and technical support.",
       "timeline.t1":
         "Released a TypeScript Telegram bot powered by Vercel AI SDK (Gemini) and Vercel Serverless Webhooks to build and deploy websites straight from chat.",
       "timeline.t2":
