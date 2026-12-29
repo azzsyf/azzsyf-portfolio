@@ -79,6 +79,8 @@
       "projects.liveDemo": "Live Demo",
       "projects.sourceCode": "Kode Sumber",
       "projects.viewRepo": "Lihat Repositori",
+      "projects.preview": "Lihat Preview",
+      "preview.zoom": "Perbesar",
       "skills.kicker": "KEAHLIAN & TEKNOLOGI",
       "skills.title": "Tech stack yang digunakan di produksi",
       "skills.languages": "Bahasa Pemrograman",
@@ -178,6 +180,8 @@
       "projects.liveDemo": "Live Demo",
       "projects.sourceCode": "Source Code",
       "projects.viewRepo": "View Repository",
+      "projects.preview": "View Preview",
+      "preview.zoom": "Zoom",
       "skills.kicker": "SKILLS & STACK",
       "skills.title": "Technologies shipped in production",
       "skills.languages": "Programming Languages",
@@ -282,6 +286,150 @@
       });
     });
   });
+
+  // ---------------------------------------------------------------------------
+  // Project Screenshot Gallery & Lightbox
+  // ---------------------------------------------------------------------------
+  const lightbox = document.getElementById("imageLightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxCounter = document.getElementById("lightboxCounter");
+  const lightboxThumbs = document.getElementById("lightboxThumbs");
+  const lightboxPrev = document.getElementById("lightboxPrev");
+  const lightboxNext = document.getElementById("lightboxNext");
+  const lightboxClose = document.getElementById("lightboxClose");
+
+  const galleries = new Map();
+  let activeLightboxSlides = [];
+  let activeLightboxIndex = 0;
+
+  function getSlideCaption(imgEl) {
+    return currentLang === "en"
+      ? imgEl.dataset.captionEn || imgEl.alt
+      : imgEl.dataset.captionId || imgEl.alt;
+  }
+
+  function getSlideLabel(imgEl, idx) {
+    return currentLang === "en"
+      ? imgEl.dataset.labelEn || `Slide ${idx + 1}`
+      : imgEl.dataset.labelId || `Slide ${idx + 1}`;
+  }
+
+  function renderLightboxSlide(index) {
+    if (!activeLightboxSlides.length) return;
+    activeLightboxIndex = (index + activeLightboxSlides.length) % activeLightboxSlides.length;
+    const current = activeLightboxSlides[activeLightboxIndex];
+
+    lightboxImg.src = current.src;
+    lightboxImg.alt = current.alt;
+    lightboxCaption.textContent = getSlideCaption(current);
+    lightboxCounter.textContent = `${activeLightboxIndex + 1} / ${activeLightboxSlides.length}`;
+
+    lightboxThumbs.querySelectorAll(".lightbox-thumb").forEach((thumb, idx) => {
+      thumb.classList.toggle("active", idx === activeLightboxIndex);
+    });
+  }
+
+  function openLightbox(galleryId, startIndex = 0) {
+    const gallery = galleries.get(galleryId);
+    if (!gallery || !lightbox) return;
+
+    activeLightboxSlides = gallery.imgs;
+    lightboxThumbs.innerHTML = "";
+    activeLightboxSlides.forEach((imgEl, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "lightbox-thumb";
+      btn.innerHTML = `<img src="${imgEl.src}" alt="" /><span>${getSlideLabel(imgEl, idx)}</span>`;
+      btn.addEventListener("click", () => renderLightboxSlide(idx));
+      lightboxThumbs.appendChild(btn);
+    });
+
+    renderLightboxSlide(startIndex);
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll(".preview-gallery").forEach((galleryEl) => {
+    const galleryId = galleryEl.dataset.gallery;
+    const imgs = Array.from(galleryEl.querySelectorAll(".gallery-img"));
+    const dots = Array.from(galleryEl.querySelectorAll(".gallery-dot"));
+    const stage = galleryEl.querySelector(".gallery-stage");
+    const prevBtn = galleryEl.querySelector(".gallery-prev");
+    const nextBtn = galleryEl.querySelector(".gallery-next");
+    let currentIndex = 0;
+
+    function showSlide(index) {
+      currentIndex = (index + imgs.length) % imgs.length;
+      imgs.forEach((img, idx) => img.classList.toggle("active", idx === currentIndex));
+      dots.forEach((dot, idx) => dot.classList.toggle("active", idx === currentIndex));
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showSlide(currentIndex - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showSlide(currentIndex + 1);
+      });
+    }
+
+    dots.forEach((dot) => {
+      dot.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showSlide(Number(dot.dataset.slide) || 0);
+      });
+    });
+
+    if (stage) {
+      stage.addEventListener("click", () => openLightbox(galleryId, currentIndex));
+      stage.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openLightbox(galleryId, currentIndex);
+        }
+      });
+    }
+
+    galleries.set(galleryId, { imgs, getCurrentIndex: () => currentIndex });
+  });
+
+  document.querySelectorAll("[data-open-gallery]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.openGallery;
+      const g = galleries.get(id);
+      openLightbox(id, g ? g.getCurrentIndex() : 0);
+    });
+  });
+
+  if (lightbox) {
+    lightbox.querySelectorAll("[data-close-lightbox]").forEach((el) => {
+      el.addEventListener("click", closeLightbox);
+    });
+    if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+    if (lightboxPrev) lightboxPrev.addEventListener("click", () => renderLightboxSlide(activeLightboxIndex - 1));
+    if (lightboxNext) lightboxNext.addEventListener("click", () => renderLightboxSlide(activeLightboxIndex + 1));
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") renderLightboxSlide(activeLightboxIndex - 1);
+      if (e.key === "ArrowRight") renderLightboxSlide(activeLightboxIndex + 1);
+    });
+  }
 
   // ---------------------------------------------------------------------------
   // Scroll Reveal

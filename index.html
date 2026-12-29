@@ -293,25 +293,43 @@
         <div class="projects-grid" id="projectsGrid">
           <!-- Project 1: presensi (Upaznet) -->
           <article class="project-card reveal" data-category="enterprise" data-repo="presensi">
-            <div class="project-preview preview-presensi" aria-hidden="true">
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <span class="mock-title">presensi · upaznet</span>
-                </div>
-                <div class="mock-presensi">
-                  <div class="presensi-row">
-                    <span class="presensi-dot"></span>
-                    <span class="presensi-label">Check-In Tercatat</span>
-                    <span class="presensi-time">08:00 WIB</span>
-                  </div>
-                  <div class="presensi-metrics">
-                    <div><strong>RBAC</strong><span>Spatie</span></div>
-                    <div><strong>OAuth</strong><span>Google</span></div>
-                    <div><strong>Export</strong><span>PDF/XLS</span></div>
-                  </div>
-                </div>
+            <div class="project-preview preview-presensi preview-gallery" data-gallery="presensi">
+              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar Sistem Presensi">
+                <img
+                  src="assets/images/presensi-admin.png"
+                  alt="Sistem Presensi Upaznet — Dashboard Admin"
+                  class="gallery-img active"
+                  data-label-id="Dashboard Admin"
+                  data-label-en="Admin Dashboard"
+                  data-caption-id="Sistem Presensi — Dashboard Super Admin (Statistik Pegawai, Grafik Presensi &amp; Shift)"
+                  data-caption-en="Attendance System — Super Admin Dashboard (Employee Stats, Monthly Chart &amp; Shifts)"
+                />
+                <img
+                  src="assets/images/presensi-staff.png"
+                  alt="Sistem Presensi Upaznet — Live Attendance Staff"
+                  class="gallery-img"
+                  data-label-id="Live Attendance"
+                  data-label-en="Live Attendance"
+                  data-caption-id="Sistem Presensi — Dashboard Staff (Live Attendance, Jam Kerja &amp; Pengajuan)"
+                  data-caption-en="Attendance System — Staff Dashboard (Live Attendance, Work Schedule &amp; Requests)"
+                />
+                <span class="gallery-zoom-hint">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                  </svg>
+                  <span data-i18n="preview.zoom">Perbesar</span>
+                </span>
               </div>
+
+              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
+              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
+
+              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview">
+                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard Admin">Admin</button>
+                <button class="gallery-dot" type="button" data-slide="1" aria-label="Live Attendance Staff">Staff</button>
+              </div>
+
               <span class="featured-badge">Upaznet · Public</span>
             </div>
 
@@ -337,34 +355,62 @@
                   <span data-i18n="projects.viewRepo">Lihat Repositori</span>
                   <span aria-hidden="true">↗</span>
                 </a>
+                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="presensi">
+                  <span data-i18n="projects.preview">Lihat Preview</span>
+                </button>
               </div>
             </div>
           </article>
 
           <!-- Project 2: Wadesk (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise">
-            <div class="project-preview preview-wadesk" aria-hidden="true">
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <span class="mock-title">wadesk · omnichannel</span>
-                </div>
-                <div class="mock-wadesk">
-                  <div class="wa-ticket">
-                    <span class="wa-badge">WA</span>
-                    <div>
-                      <strong>Tiket #2048 · Pelanggan</strong>
-                      <span>Assigned ke CS &amp; NOC</span>
-                    </div>
-                    <span class="wa-status">Live</span>
-                  </div>
-                  <div class="wa-stats">
-                    <span>Multi-Agent</span>
-                    <span>Omnichannel</span>
-                    <span>Helpdesk</span>
-                  </div>
-                </div>
+          <article class="project-card reveal" data-category="enterprise" data-repo="wadesk">
+            <div class="project-preview preview-wadesk preview-gallery" data-gallery="wadesk">
+              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar Wadesk Omnichannel">
+                <img
+                  src="assets/images/wadesk-dashboard.png"
+                  alt="Wadesk — Dashboard Ringkasan Semua Cabang"
+                  class="gallery-img active"
+                  data-label-id="Dashboard"
+                  data-label-en="Dashboard"
+                  data-caption-id="Wadesk — Dashboard Ringkasan Semua Cabang (Chat Masuk, SLA Respon &amp; Grafik Per Jam)"
+                  data-caption-en="Wadesk — All-Branch Summary Dashboard (Incoming Chats, Response SLA &amp; Hourly Chart)"
+                />
+                <img
+                  src="assets/images/wadesk-inbox.jpg"
+                  alt="Wadesk — Inbox WhatsApp Multi-Cabang"
+                  class="gallery-img"
+                  data-label-id="Inbox"
+                  data-label-en="Inbox"
+                  data-caption-id="Wadesk — Inbox Terpusat Multi-Cabang (UNB, UNR, UHO &amp; Filter Percakapan)"
+                  data-caption-en="Wadesk — Centralized Multi-Branch Inbox (UNB, UNR, UHO &amp; Chat Filters)"
+                />
+                <img
+                  src="assets/images/wadesk-ai-rules.png"
+                  alt="Wadesk — Pengaturan Aturan Balasan AI"
+                  class="gallery-img"
+                  data-label-id="AI Auto-Reply"
+                  data-label-en="AI Auto-Reply"
+                  data-caption-id="Wadesk — Pengaturan Aturan Balasan AI (Prioritas Template Helpdesk &amp; Uji Pesan)"
+                  data-caption-en="Wadesk — AI Auto-Reply Rules (Helpdesk Template Priority &amp; Message Testing)"
+                />
+                <span class="gallery-zoom-hint">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                  </svg>
+                  <span data-i18n="preview.zoom">Perbesar</span>
+                </span>
               </div>
+
+              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
+              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
+
+              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview Wadesk">
+                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard">Dashboard</button>
+                <button class="gallery-dot" type="button" data-slide="1" aria-label="Inbox">Inbox</button>
+                <button class="gallery-dot" type="button" data-slide="2" aria-label="AI Auto-Reply">AI Rules</button>
+              </div>
+
               <span class="featured-badge badge-private">Upaznet · Private</span>
             </div>
 
@@ -381,36 +427,57 @@
               <div class="tag-list">
                 <span>Omnichannel</span>
                 <span>WhatsApp Helpdesk</span>
+                <span>AI Auto-Reply</span>
                 <span>Multi-Agent</span>
-                <span>Backend API</span>
               </div>
               <div class="project-links">
+                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="wadesk">
+                  <span data-i18n="projects.preview">Lihat Preview</span>
+                </button>
                 <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
               </div>
             </div>
           </article>
 
           <!-- Project 3: Cloudmin (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise">
-            <div class="project-preview preview-cloudmin" aria-hidden="true">
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <span class="mock-title">cloudmin · archive</span>
-                </div>
-                <div class="mock-cloudmin">
-                  <div class="doc-row">
-                    <span class="doc-icon">PDF</span>
-                    <span>Kontrak_Mitra_ISP.pdf</span>
-                    <span class="doc-ok">Synced</span>
-                  </div>
-                  <div class="doc-row">
-                    <span class="doc-icon doc-alt">DOC</span>
-                    <span>Arsip_Operasional_2026</span>
-                    <span class="doc-ok">Indexed</span>
-                  </div>
-                </div>
+          <article class="project-card reveal" data-category="enterprise" data-repo="cloudmin">
+            <div class="project-preview preview-cloudmin preview-gallery" data-gallery="cloudmin">
+              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar Cloudmin">
+                <img
+                  src="assets/images/cloudmin-dashboard.png"
+                  alt="Cloudmin — Dashboard Admin"
+                  class="gallery-img active"
+                  data-label-id="Dashboard"
+                  data-label-en="Dashboard"
+                  data-caption-id="Cloudmin — Dashboard Admin (Ringkasan FPD, FPP, RAB, Tren Pengajuan &amp; Status Approval)"
+                  data-caption-en="Cloudmin — Admin Dashboard (FPD, FPP, RAB Summary, Submission Trends &amp; Approval Status)"
+                />
+                <img
+                  src="assets/images/cloudmin-monitoring.png"
+                  alt="Cloudmin — Monitoring Pengajuan"
+                  class="gallery-img"
+                  data-label-id="Monitoring"
+                  data-label-en="Monitoring"
+                  data-caption-id="Cloudmin — Monitoring Pengajuan (Daftar FPD/FPP/RAB, Filter Divisi &amp; Status Approval)"
+                  data-caption-en="Cloudmin — Submission Monitoring (FPD/FPP/RAB Tracking, Division &amp; Approval Filters)"
+                />
+                <span class="gallery-zoom-hint">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                  </svg>
+                  <span data-i18n="preview.zoom">Perbesar</span>
+                </span>
               </div>
+
+              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
+              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
+
+              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview Cloudmin">
+                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard">Dashboard</button>
+                <button class="gallery-dot" type="button" data-slide="1" aria-label="Monitoring">Monitoring</button>
+              </div>
+
               <span class="featured-badge badge-private">Upaznet · Private</span>
             </div>
 
@@ -426,36 +493,68 @@
               </p>
               <div class="tag-list">
                 <span>Digital Archive</span>
-                <span>Document Vault</span>
-                <span>Backend API</span>
-                <span>Access Control</span>
+                <span>FPD / FPP / RAB</span>
+                <span>Approval Flow</span>
+                <span>Stock &amp; Kasbon</span>
               </div>
               <div class="project-links">
+                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="cloudmin">
+                  <span data-i18n="projects.preview">Lihat Preview</span>
+                </button>
                 <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
               </div>
             </div>
           </article>
 
-          <!-- Project 4: Billing ISP (Upaznet) -->
-          <article class="project-card reveal" data-category="enterprise">
-            <div class="project-preview preview-billing" aria-hidden="true">
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <span class="mock-title">billing · upaznet</span>
-                </div>
-                <div class="mock-billing">
-                  <div class="bill-head">
-                    <span>Invoice Bulanan ISP</span>
-                    <strong class="bill-paid">LUNAS</strong>
-                  </div>
-                  <div class="bill-bars">
-                    <span style="width: 84%"></span>
-                    <span style="width: 66%"></span>
-                    <span style="width: 92%"></span>
-                  </div>
-                </div>
+          <!-- Project 4: Billing ISP / CustPanel (Upaznet) -->
+          <article class="project-card reveal" data-category="enterprise" data-repo="custpanel">
+            <div class="project-preview preview-billing preview-gallery" data-gallery="custpanel">
+              <div class="gallery-stage" role="button" tabindex="0" aria-label="Buka preview gambar CustPanel Billing ISP">
+                <img
+                  src="assets/images/custpanel-dashboard.png"
+                  alt="CustPanel — Dashboard Laporan Sales Marketing"
+                  class="gallery-img active"
+                  data-label-id="Dashboard"
+                  data-label-en="Dashboard"
+                  data-caption-id="CustPanel — Dashboard Laporan Sales Marketing (Total PSB, Grafik Penjualan &amp; Layanan)"
+                  data-caption-en="CustPanel — Sales Marketing Dashboard (Total PSB, Sales Chart &amp; Services)"
+                />
+                <img
+                  src="assets/images/custpanel-tagihan.png"
+                  alt="CustPanel — Manajemen Tagihan Pelanggan"
+                  class="gallery-img"
+                  data-label-id="Tagihan"
+                  data-label-en="Billing"
+                  data-caption-id="CustPanel — Tagihan Pelanggan (Status Pembayaran, Winpay QRIS &amp; Kirim WA Tagihan)"
+                  data-caption-en="CustPanel — Customer Billing (Payment Status, Winpay QRIS &amp; WhatsApp Billing)"
+                />
+                <img
+                  src="assets/images/custpanel-ftth.jpg"
+                  alt="CustPanel — Peta Jaringan FTTH &amp; Map Sales"
+                  class="gallery-img"
+                  data-label-id="Map FTTH"
+                  data-label-en="FTTH Map"
+                  data-caption-id="CustPanel — Peta Jaringan FTTH &amp; Map Sales (ODP, ODC, OTB &amp; Pencarian Koordinat)"
+                  data-caption-en="CustPanel — FTTH Network &amp; Sales Map (ODP, ODC, OTB &amp; Coordinate Lookup)"
+                />
+                <span class="gallery-zoom-hint">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                  </svg>
+                  <span data-i18n="preview.zoom">Perbesar</span>
+                </span>
               </div>
+
+              <button class="gallery-nav gallery-prev" type="button" aria-label="Gambar sebelumnya">‹</button>
+              <button class="gallery-nav gallery-next" type="button" aria-label="Gambar berikutnya">›</button>
+
+              <div class="gallery-dots" role="tablist" aria-label="Pilih gambar preview CustPanel">
+                <button class="gallery-dot active" type="button" data-slide="0" aria-label="Dashboard">Dashboard</button>
+                <button class="gallery-dot" type="button" data-slide="1" aria-label="Tagihan">Tagihan</button>
+                <button class="gallery-dot" type="button" data-slide="2" aria-label="Map FTTH">FTTH</button>
+              </div>
+
               <span class="featured-badge badge-private">Upaznet · Private</span>
             </div>
 
@@ -464,7 +563,7 @@
                 <span class="lang-pill"><span class="lang-dot dot-php"></span>ISP Billing System</span>
                 <span class="repo-date">PT Dimensi Jaringan Bersinar</span>
               </div>
-              <h3>Sistem Billing ISP — Upaznet</h3>
+              <h3>CustPanel — Sistem Billing ISP</h3>
               <p data-i18n="proj.billing">
                 Sistem penagihan dan manajemen layanan pelanggan ISP untuk otomatisasi pembuatan invoice bulanan,
                 pemantauan status pembayaran, manajemen paket internet, dan pelaporan keuangan operasional.
@@ -473,9 +572,12 @@
                 <span>ISP Billing</span>
                 <span>Invoicing</span>
                 <span>Customer Panel</span>
-                <span>Reporting</span>
+                <span>FTTH Map</span>
               </div>
               <div class="project-links">
+                <button type="button" class="btn btn-sm btn-outline open-preview-btn" data-open-gallery="custpanel">
+                  <span data-i18n="projects.preview">Lihat Preview</span>
+                </button>
                 <span class="private-pill" data-i18n="projects.privateBadge">🔒 Internal ISP · Private Repo</span>
               </div>
             </div>
@@ -857,6 +959,26 @@
       <a href="#top" class="back-top" data-i18n="footer.top">Kembali ke atas ↑</a>
     </div>
   </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="imageLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Preview Gambar Proyek">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <span class="lightbox-counter" id="lightboxCounter">1 / 2</span>
+          <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup preview">×</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Gambar sebelumnya">‹</button>
+        <img src="" alt="" id="lightboxImg" />
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Gambar berikutnya">›</button>
+      </div>
+      <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+    </div>
+  </div>
 
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
