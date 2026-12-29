@@ -58,7 +58,6 @@
       "filter.all": "All",
       "filter.enterprise": "Enterprise (ISP)",
       "filter.ai": "AI & Bot",
-      "filter.fullstack": "Full-Stack",
       "filter.frontend": "Frontend",
       "projects.privateBadge": "🔒 Internal ISP · Private Repo",
       "proj.wadesk":
@@ -71,12 +70,8 @@
         "Android customer mobile app (MyUpaz APK) and backend services enabling Upaznet subscribers to check service status, view and pay bills, and request technical support.",
       "proj.telebot":
         "AI-powered Telegram bot that generates responsive websites directly from chat prompts using Vercel AI SDK (Gemini), complete with live revisions (/revisi) and 24/7 Vercel Serverless Webhook auto-deploy.",
-      "proj.zadev":
-        "Digital agency and web studio platform built with Laravel & Blade. Showcases business website services, landing pages, online stores, digital branding, and a Vercel-ready Dockerfile.",
       "proj.presensi":
         "Production-scale attendance & HR management system built with Laravel 12, Livewire 3 + Volt, Spatie Permission (RBAC), Google OAuth & Calendar, PDF/Excel reporting, AWS S3, Redis, and Docker.",
-      "proj.majumapan":
-        "Modern flower shop landing page showcasing fresh bouquet collections for gifts, birthdays, graduations, and weddings with a soft, lightweight responsive design.",
       "proj.bangkit":
         "Business and catalog website for PT. Bangkit CCTV Online showcasing CCTV hardware, installation services, POS cash registers, gaming PCs, and business technology solutions.",
       "proj.kms":
