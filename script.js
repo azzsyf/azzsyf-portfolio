@@ -77,7 +77,12 @@
         "Production-scale attendance & HR management system built with Laravel 12, Livewire 3 + Volt, Spatie Permission (RBAC), Google OAuth & Calendar, PDF/Excel reporting, AWS S3, Redis, and Docker.",
       "proj.majumapan":
         "Modern flower shop landing page showcasing fresh bouquet collections for gifts, birthdays, graduations, and weddings with a soft, lightweight responsive design.",
+      "proj.bangkit":
+        "Business and catalog website for PT. Bangkit CCTV Online showcasing CCTV hardware, installation services, POS cash registers, gaming PCs, and business technology solutions.",
+      "proj.kms":
+        "Business profile website for UD Karya Manis Sejahtera (Authentic Tulungagung Palm Sugar) highlighting natural sugar production quality and product offerings.",
       "projects.liveDemo": "Live Demo",
+      "projects.visitSite": "Visit Website",
       "projects.sourceCode": "Source Code",
       "projects.viewRepo": "View Repository",
       "projects.preview": "View Preview",
