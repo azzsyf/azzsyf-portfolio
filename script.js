@@ -7,114 +7,9 @@
   const mobileMenu = document.getElementById("mobileMenu");
 
   // ---------------------------------------------------------------------------
-  // Translations (ID / EN)
+  // Translations (index.html = default ID, script.js = EN)
   // ---------------------------------------------------------------------------
   const translations = {
-    id: {
-      "nav.about": "Tentang",
-      "nav.experience": "Pengalaman",
-      "nav.projects": "Proyek",
-      "nav.skills": "Keahlian",
-      "nav.contact": "Kontak",
-      "hero.status": "Tersedia untuk proyek & kolaborasi",
-      "hero.greeting": "Halo, saya",
-      "hero.role": "Full-Stack Web Developer di <strong>PT Dimensi Jaringan Bersinar (Upaznet)</strong> &amp; Pendiri <strong>ZADEV.ID</strong>",
-      "hero.desc":
-        "Membangun ekosistem sistem produksi untuk perusahaan ISP — meliputi <strong>Presensi</strong>, <strong>Billing</strong>, <strong>Cloudmin</strong>, <strong>Wadesk Omnichannel</strong>, dan <strong>APK MyUpaz</strong> — serta produk web modern dan bot <strong>AI Telegram</strong> berbasis <strong>Laravel</strong>, <strong>TypeScript</strong>, dan <strong>Vercel AI SDK</strong>.",
-      "hero.ctaPrimary": "Lihat Proyek",
-      "hero.ctaSecondary": "Profil GitHub",
-      "profile.tagline": "Web & Digital Studio",
-      "stats.projects": "Proyek",
-      "stats.isp": "Sistem ISP",
-      "stats.since": "GitHub Sejak",
-      "exp.kicker": "PENGALAMAN KERJA",
-      "exp.title": "Membangun sistem inti di industri ISP",
-      "exp.present": "Sekarang",
-      "exp.current": "Aktif",
-      "exp.role": "Full-Stack Web & Application Developer",
-      "exp.summary":
-        "Berperan aktif dalam pengembangan dan pemeliharaan ekosistem aplikasi internal maupun layanan pelanggan perusahaan penyedia layanan internet (ISP) Upaznet — mencakup sistem operasional SDM, penagihan, digitalisasi dokumen, omnichannel WhatsApp helpdesk, hingga aplikasi mobile pelanggan.",
-      "exp.h1": "<strong>Sistem Website Presensi</strong> — Manajemen kehadiran karyawan berbasis Laravel 12, Livewire 3, RBAC, Google OAuth & Calendar, serta export PDF/Excel.",
-      "exp.h2": "<strong>Sistem Billing ISP</strong> — Pengelolaan tagihan, siklus pembayaran, dan administrasi pelanggan layanan internet.",
-      "exp.h3": "<strong>Cloudmin</strong> — Platform digitalisasi berkas & manajemen arsip dokumen operasional perusahaan.",
-      "exp.h4": "<strong>Wadesk</strong> — Aplikasi web omnichannel untuk WhatsApp Helpdesk guna mempercepat penanganan tiket & layanan pelanggan.",
-      "exp.h5": "<strong>APK MyUpaz</strong> — Aplikasi mobile pelanggan Upaznet untuk akses informasi layanan, tagihan, dan bantuan secara mandiri.",
-      "about.kicker": "TENTANG SAYA",
-      "about.title": "Mengubah ide menjadi pengalaman web yang nyata",
-      "about.desc":
-        "Berfokus pada pengembangan website modern yang memadukan desain visual yang rapi, performa cepat, dan otomasi berbasis AI.",
-      "about.p1Title": "AI & Otomasi Serverless",
-      "about.p1Desc":
-        "Mengintegrasikan LLM (Gemini) lewat Vercel AI SDK, bot Telegram (grammY), dan webhook serverless untuk otomatisasi pembuatan hingga deployment website langsung dari chat.",
-      "about.p2Title": "Full-Stack Web & Studio",
-      "about.p2Desc":
-        "Membangun platform bisnis dan profil studio digital menggunakan Laravel, Blade, PHP, dan containerization (Docker) yang siap dideploy ke cloud modern.",
-      "about.p3Title": "Frontend & Landing Page",
-      "about.p3Desc":
-        "Merancang landing page UMKM, company profile, dan katalog produk modern dengan tipografi rapi, tampilan responsif di semua perangkat, dan performa ringan.",
-      "projects.kicker": "PROYEK PILIHAN",
-      "projects.title": "Karya Enterprise (ISP) & Open-Source",
-      "filter.all": "Semua",
-      "filter.enterprise": "Enterprise (ISP)",
-      "filter.ai": "AI & Bot",
-      "filter.fullstack": "Full-Stack",
-      "filter.frontend": "Frontend",
-      "projects.privateBadge": "🔒 Internal ISP · Private Repo",
-      "proj.wadesk":
-        "Platform web omnichannel untuk WhatsApp Helpdesk perusahaan ISP Upaznet. Memungkinkan tim CS & NOC mengelola pesan pelanggan secara terpusat, kolaborasi multi-agent, dan eskalasi tiket gangguan lebih cepat.",
-      "proj.cloudmin":
-        "Sistem digitalisasi berkas dan manajemen arsip elektronik untuk mendukung operasional tanpa kertas di PT Dimensi Jaringan Bersinar, memudahkan pencarian, pengelompokan, dan kontrol akses dokumen.",
-      "proj.billing":
-        "Sistem penagihan dan manajemen layanan pelanggan ISP untuk otomatisasi pembuatan invoice bulanan, pemantauan status pembayaran, manajemen paket internet, dan pelaporan keuangan operasional.",
-      "proj.myupaz":
-        "Aplikasi mobile pelanggan ISP Upaznet (APK Android) beserta layanan backend-nya untuk memudahkan pelanggan memantau status koneksi internet, melihat & membayar tagihan, serta mengajukan bantuan teknis.",
-      "proj.telebot":
-        "Bot Telegram berbasis AI untuk membuat website responsif langsung dari prompt chat menggunakan Vercel AI SDK (Gemini), lengkap dengan fitur revisi (/revisi) dan auto-deploy 24 jam ke Vercel Serverless Webhook.",
-      "proj.zadev":
-        "Website agensi dan studio digital yang dibangun dengan Laravel & Blade. Menampilkan layanan pembuatan website bisnis, landing page, toko online, branding digital, serta konfigurasi Dockerfile untuk Vercel.",
-      "proj.presensi":
-        "Aplikasi manajemen presensi & kehadiran berskala produksi menggunakan Laravel 12, Livewire 3 + Volt, Spatie Permission (RBAC), Google OAuth & Calendar, export laporan PDF/Excel, AWS S3, Redis, serta Docker.",
-      "proj.majumapan":
-        "Landing page toko bunga modern untuk menampilkan katalog buket bunga segar untuk hadiah, ulang tahun, wisuda, dan pernikahan dengan desain lembut yang responsif dan ringan.",
-      "projects.liveDemo": "Live Demo",
-      "projects.sourceCode": "Kode Sumber",
-      "projects.viewRepo": "Lihat Repositori",
-      "projects.preview": "Lihat Preview",
-      "preview.zoom": "Perbesar",
-      "skills.kicker": "KEAHLIAN & TEKNOLOGI",
-      "skills.title": "Tech stack yang digunakan di produksi",
-      "skills.languages": "Bahasa Pemrograman",
-      "skills.frameworks": "Framework & Library",
-      "skills.infra": "Cloud, Deploy & Tools",
-      "skills.breakdownTitle": "Distribusi Bahasa GitHub",
-      "skills.breakdownSub":
-        "Berdasarkan total baris kode publik di repositori <code>github.com/azzsyf</code>.",
-      "timeline.kicker": "PERJALANAN",
-      "timeline.title": "Jejak karya & rilis terbaru",
-      "timeline.t0Title": "PT Dimensi Jaringan Bersinar (Upaznet ISP)",
-      "timeline.t0Intro": "Terlibat dalam pengembangan ekosistem sistem ISP Upaznet:",
-      "timeline.t0p1": "<strong>Sistem Presensi</strong> — Manajemen kehadiran karyawan berbasis Laravel 12, Livewire 3, RBAC, Google OAuth &amp; Calendar, serta export PDF/Excel.",
-      "timeline.t0p2": "<strong>CustPanel (Billing ISP)</strong> — Sistem penagihan bulanan, manajemen pelanggan, pembayaran Winpay QRIS, dan peta jaringan FTTH.",
-      "timeline.t0p3": "<strong>Cloudmin</strong> — Digitalisasi berkas operasional, pengajuan FPD/FPP/RAB, alur approval, serta monitoring kasbon &amp; stok.",
-      "timeline.t0p4": "<strong>Wadesk</strong> — Web omnichannel WhatsApp Helpdesk multi-cabang lengkap dengan aturan balasan otomatis berbasis AI.",
-      "timeline.t0p5": "<strong>APK MyUpaz</strong> — Aplikasi mobile pelanggan untuk memantau status layanan internet, tagihan, dan bantuan teknis.",
-      "timeline.t1":
-        "Merilis bot Telegram TypeScript dengan Vercel AI SDK (Gemini) dan Vercel Serverless Webhook yang mampu membuat dan men-deploy website otomatis langsung dari chat.",
-      "timeline.t2":
-        "Membangun platform studio digital berbasis Laravel & Blade lengkap dengan konfigurasi Docker untuk layanan pembuatan website bisnis dan branding.",
-      "timeline.t3Title": "Bloom & Petal — Landing Page UMKM",
-      "timeline.t3":
-        "Meluncurkan landing page toko bunga Bloom & Petal dengan desain responsif yang ringan dan di-publish secara live melalui GitHub Pages.",
-      "timeline.t4Title": "Bergabung di GitHub (@azzsyf)",
-      "timeline.t4":
-        "Memulai perjalanan open-source dan eksplorasi pengembangan web modern di GitHub.",
-      "contact.kicker": "MARI BERKOLABORASI",
-      "contact.title": "Punya ide website atau bot AI?",
-      "contact.desc":
-        "Terbuka untuk pembuatan website bisnis, landing page, aplikasi Laravel, maupun integrasi AI & bot otomatis. Hubungi saya langsung melalui GitHub atau Gmail di bawah ini.",
-      "footer.rights": "Dibuat dengan kode yang bersih.",
-      "footer.top": "Kembali ke atas ↑",
-    },
     en: {
       "nav.about": "About",
       "nav.experience": "Experience",
@@ -199,8 +94,8 @@
       "timeline.t0Title": "PT Dimensi Jaringan Bersinar (Upaznet ISP)",
       "timeline.t0Intro": "Contributing to the Upaznet ISP production ecosystem:",
       "timeline.t0p1": "<strong>Attendance System</strong> — Employee attendance platform built with Laravel 12, Livewire 3, RBAC, Google OAuth &amp; Calendar, plus PDF/Excel exports.",
-      "timeline.t0p2": "<strong>CustPanel (ISP Billing)</strong> — Monthly invoicing, subscriber management, Winpay QRIS payments, and FTTH network mapping.",
-      "timeline.t0p3": "<strong>Cloudmin</strong> — Operational document digitization, FPD/FPP/RAB submissions, approval flows, plus cash advance &amp; stock monitoring.",
+      "timeline.t0p2": "<strong>CustPanel (ISP Billing)</strong> — Monthly invoicing, subscriber management, Winpay QRIS payments, and FTTH network mapping built with Laravel, Livewire, RBAC, MySQL, Leaflet.js, PDF/Excel exports, and WhatsApp API integration for automated billing notifications.",
+      "timeline.t0p3": "<strong>Cloudmin</strong> — Operational document digitization, FPD/FPP/RAB submissions, approval flows, plus cash advance &amp; stock monitoring built with Laravel, RBAC, MySQL, WhatsApp API notifications, and a Vue.js frontend.",
       "timeline.t0p4": "<strong>Wadesk</strong> — Multi-branch WhatsApp Omnichannel Helpdesk web app with AI-powered auto-reply rules.",
       "timeline.t0p5": "<strong>MyUpaz APK</strong> — Customer mobile app to check internet connection status, bills, and technical support.",
       "timeline.t1":
@@ -224,13 +119,26 @@
 
   let currentLang = localStorage.getItem("azzsyf-lang") || "id";
 
+  // Simpan teks asli dari index.html sebagai sumber utama bahasa Indonesia (ID)
+  const defaultHtmlMap = new Map();
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    defaultHtmlMap.set(el, el.innerHTML);
+  });
+
   function applyLanguage(lang) {
     currentLang = lang;
     localStorage.setItem("azzsyf-lang", lang);
     html.setAttribute("lang", lang);
     langLabel.textContent = lang.toUpperCase();
 
-    const dict = translations[lang] || translations.id;
+    if (lang === "id") {
+      defaultHtmlMap.forEach((originalHtml, el) => {
+        el.innerHTML = originalHtml;
+      });
+      return;
+    }
+
+    const dict = translations[lang] || {};
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (dict[key]) {
