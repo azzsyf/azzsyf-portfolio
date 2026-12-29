@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — Mohammad Aziz Syafi'i (azzsyf)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #060913;
+        --paper: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #0284c7;
+        --accent-soft: #e0f2fe;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+        padding: 28px 16px 56px;
+      }
+
+      .toolbar {
+        max-width: 860px;
+        margin: 0 auto 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid rgba(148, 163, 184, 0.28);
+        background: rgba(15, 23, 42, 0.85);
+        color: #f8fafc;
+        transition: transform 0.15s ease, border-color 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+        border-color: #38bdf8;
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #38bdf8, #818cf8);
+        border-color: transparent;
+        color: #ffffff;
+      }
+
+      .cv-sheet {
+        max-width: 860px;
+        margin: 0 auto;
+        background: var(--paper);
+        border-radius: 16px;
+        padding: 42px 46px;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      }
+
+      .cv-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 24px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid var(--text);
+        margin-bottom: 22px;
+        flex-wrap: wrap;
+      }
+
+      .cv-name {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 1.95rem;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+
+      .cv-role {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--accent);
+        margin-top: 4px;
+      }
+
+      .cv-contact {
+        display: grid;
+        gap: 4px;
+        font-size: 0.85rem;
+        color: var(--muted);
+        text-align: right;
+      }
+
+      .cv-contact a {
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      .cv-contact a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+      }
+
+      .cv-section {
+        margin-bottom: 22px;
+      }
+
+      .cv-section:last-child {
+        margin-bottom: 0;
+      }
+
+      .cv-section-title {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 0.92rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 12px;
+      }
+
+      .cv-summary {
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+
+      .exp-block {
+        margin-bottom: 14px;
+      }
+
+      .exp-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .exp-top h3 {
+        font-size: 1rem;
+        font-weight: 700;
+      }
+
+      .exp-date {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+
+      .exp-org {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      .cv-list {
+        list-style: disc;
+        padding-left: 18px;
+        display: grid;
+        gap: 6px;
+        font-size: 0.89rem;
+        color: var(--muted);
+      }
+
+      .cv-list strong {
+        color: var(--text);
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px 20px;
+        font-size: 0.88rem;
+      }
+
+      .skill-row strong {
+        display: block;
+        color: var(--text);
+        margin-bottom: 2px;
+      }
+
+      .skill-row span {
+        color: var(--muted);
+      }
+
+      @media (max-width: 640px) {
+        .cv-sheet {
+          padding: 26px 20px;
+        }
+        .cv-contact {
+          text-align: left;
+        }
+        .skills-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+          padding: 0;
+        }
+        .toolbar {
+          display: none;
+        }
+        .cv-sheet {
+          box-shadow: none;
+          border-radius: 0;
+          padding: 0;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <a href="index.html" class="btn">← Kembali ke Portofolio</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">
+        Cetak / Simpan PDF
+      </button>
+    </div>
+
+    <main class="cv-sheet">
+      <header class="cv-header">
+        <div>
+          <h1 class="cv-name">Mohammad Aziz Syafi'i</h1>
+          <p class="cv-role">Full-Stack Web Developer &amp; AI Builder (azzsyf · ZADEV.ID)</p>
+        </div>
+        <div class="cv-contact">
+          <a href="mailto:mohammadazizsyafii@gmail.com">mohammadazizsyafii@gmail.com</a>
+          <a href="https://github.com/azzsyf" target="_blank" rel="noopener noreferrer">github.com/azzsyf</a>
+          <span>Indonesia</span>
+        </div>
+      </header>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Ringkasan Profil</h2>
+        <p class="cv-summary">
+          Full-Stack Web &amp; Application Developer berpengalaman dalam membangun ekosistem sistem produksi
+          untuk perusahaan ISP (PT Dimensi Jaringan Bersinar / Upaznet) — mencakup sistem SDM/Presensi,
+          Billing ISP &amp; pemetaan FTTH, digitalisasi dokumen, omnichannel WhatsApp Helpdesk berbasis AI,
+          serta aplikasi mobile pelanggan. Juga membangun produk web modern dan otomasi bot Telegram berbasis
+          Laravel, TypeScript, dan Vercel AI SDK.
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Pengalaman Kerja</h2>
+        <div class="exp-block">
+          <div class="exp-top">
+            <h3>Full-Stack Web &amp; Application Developer</h3>
+            <span class="exp-date">Feb 2025 — Sekarang</span>
+          </div>
+          <p class="exp-org">PT Dimensi Jaringan Bersinar · Upaznet (ISP)</p>
+          <ul class="cv-list">
+            <li>
+              <strong>Sistem Presensi:</strong> Manajemen kehadiran karyawan berbasis Laravel 12, Livewire 3 + Volt,
+              Spatie RBAC, Google OAuth &amp; Calendar, export PDF/Excel, AWS S3, Redis, dan Docker.
+            </li>
+            <li>
+              <strong>CustPanel (Billing ISP):</strong> Sistem penagihan bulanan, manajemen pelanggan, pembayaran
+              Winpay QRIS, peta jaringan FTTH (Leaflet.js), export PDF/Excel, serta integrasi WhatsApp API untuk
+              tagihan otomatis.
+            </li>
+            <li>
+              <strong>Cloudmin:</strong> Digitalisasi berkas operasional, pengajuan FPD/FPP/RAB, alur approval,
+              monitoring kasbon &amp; stok berbasis Laravel, MySQL, RBAC, WhatsApp API, dan frontend Vue.js.
+            </li>
+            <li>
+              <strong>Wadesk:</strong> Platform web omnichannel WhatsApp Helpdesk multi-cabang dengan dashboard SLA
+              dan aturan balasan otomatis berbasis AI.
+            </li>
+            <li>
+              <strong>APK MyUpaz:</strong> Aplikasi mobile pelanggan Android untuk memantau status layanan internet,
+              tagihan, dan bantuan teknis.
+            </li>
+          </ul>
+        </div>
+
+        <div class="exp-block">
+          <div class="exp-top">
+            <h3>Founder &amp; Web Developer</h3>
+            <span class="exp-date">2023 — Sekarang</span>
+          </div>
+          <p class="exp-org">ZADEV.ID · Web &amp; Digital Studio</p>
+          <ul class="cv-list">
+            <li>
+              Membangun website bisnis, landing page UMKM (seperti Bloom &amp; Petal), dan platform studio digital
+              berbasis Laravel, Blade, dan Docker.
+            </li>
+            <li>
+              Mengembangkan <strong>Tele Web Bot</strong> (TypeScript, Vercel AI SDK Gemini, grammY) untuk membuat
+              dan men-deploy website responsif otomatis langsung dari chat Telegram.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title">Keahlian Teknis</h2>
+        <div class="skills-grid">
+          <div class="skill-row">
+            <strong>Bahasa Pemrograman</strong>
+            <span>PHP, TypeScript, JavaScript, HTML5, CSS3, SQL</span>
+          </div>
+          <div class="skill-row">
+            <strong>Framework &amp; Library</strong>
+            <span>Laravel 12, Livewire 3, Vue.js, Blade, Tailwind CSS, Vercel AI SDK, grammY</span>
+          </div>
+          <div class="skill-row">
+            <strong>Database &amp; Infrastruktur</strong>
+            <span>MySQL, Redis, AWS S3, Docker, Vercel Serverless, GitHub Pages</span>
+          </div>
+          <div class="skill-row">
+            <strong>Integrasi &amp; Lainnya</strong>
+            <span>Google Gemini API, WhatsApp API, Winpay QRIS, Google OAuth, Leaflet.js, REST API</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

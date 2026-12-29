@@ -23,6 +23,7 @@
         "Building production systems for an ISP company — including <strong>Attendance</strong>, <strong>ISP Billing</strong>, <strong>Cloudmin</strong>, <strong>Wadesk Omnichannel</strong>, and <strong>MyUpaz APK</strong> — alongside modern web products and <strong>AI Telegram bots</strong> with <strong>Laravel</strong>, <strong>TypeScript</strong>, and <strong>Vercel AI SDK</strong>.",
       "hero.ctaPrimary": "Explore Projects",
       "hero.ctaSecondary": "GitHub Profile",
+      "hero.ctaCv": "View CV",
       "profile.tagline": "Web & Digital Studio",
       "stats.projects": "Projects",
       "stats.isp": "ISP Systems",
