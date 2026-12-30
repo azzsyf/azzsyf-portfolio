@@ -1179,12 +1179,19 @@ code, .mono-tag {
   z-index: 4;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  max-width: calc(100% - 20px);
+  overflow-x: auto;
+  scrollbar-width: none;
   padding: 4px;
   border-radius: 999px;
   background: rgba(6, 9, 19, 0.72);
   border: 1px solid rgba(148, 163, 184, 0.24);
   backdrop-filter: blur(8px);
+}
+
+.gallery-dots::-webkit-scrollbar {
+  display: none;
 }
 
 .gallery-dot {
@@ -1732,6 +1739,7 @@ code, .mono-tag {
 .dot-blade { background: #f7523f; }
 .dot-php { background: #777bb4; }
 .dot-html { background: #e34c26; }
+.dot-vue { background: #42b883; }
 
 .project-body h3 {
   font-size: 1.25rem;

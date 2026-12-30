@@ -226,7 +226,9 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  ></path>
                   <polyline points="14 2 14 8 20 8"></polyline>
                   <line x1="16" y1="13" x2="8" y2="13"></line>
                   <line x1="16" y1="17" x2="8" y2="17"></line>
@@ -276,7 +278,7 @@
 
             <div class="profile-stats">
               <div class="stat-item">
-                <strong>8</strong>
+                <strong>10</strong>
                 <span data-i18n="stats.projects">Proyek</span>
               </div>
               <div class="stat-item">
@@ -498,6 +500,16 @@
               <button
                 class="filter-btn"
                 type="button"
+                data-filter="fullstack"
+                role="tab"
+                aria-selected="false"
+                data-i18n="filter.fullstack"
+              >
+                Full-Stack
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
                 data-filter="frontend"
                 role="tab"
                 aria-selected="false"
@@ -626,21 +638,15 @@
                   <span>Redis &amp; S3</span>
                 </div>
                 <div class="project-links">
-                  <a
-                    href="https://github.com/noc-upaznet/presensi"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-sm btn-primary"
-                  >
-                    <span data-i18n="projects.viewRepo">Lihat Repositori</span>
-                    <span aria-hidden="true">↗</span>
-                  </a>
                   <button
                     type="button"
                     class="btn btn-sm btn-outline open-preview-btn"
                     data-open-gallery="presensi"
                   >
                     <span data-i18n="projects.preview">Lihat Preview</span>
+                    <span class="private-pill" data-i18n="projects.privateBadge"
+                      >🔒 Internal ISP · Private Repo</span
+                    >
                   </button>
                 </div>
               </div>
@@ -1123,58 +1129,161 @@
               </div>
             </article>
 
-            <!-- Project 6: tele-web-bot -->
+            <!-- Project 7: SiCatatDuit -->
             <article
               class="project-card reveal"
               data-category="ai"
-              data-repo="tele-web-bot"
+              data-repo="sicatatduit"
             >
-              <div class="project-preview preview-telebot" aria-hidden="true">
-                <div class="mock-window">
-                  <div class="mock-bar">
-                    <span></span><span></span><span></span>
-                    <span class="mock-title">@tele_web_bot</span>
-                  </div>
-                  <div class="mock-chat">
-                    <div class="chat-bubble user">
-                      /buat Landing page coffee shop tema dark
-                    </div>
-                    <div class="chat-bubble bot">
-                      <span class="bot-badge">Gemini AI</span> Generating HTML +
-                      Tailwind...<br />
-                      <span class="bot-ok">✓ Deployed to Vercel!</span>
-                    </div>
-                  </div>
+              <div
+                class="project-preview preview-gallery"
+                data-gallery="sicatatduit"
+              >
+                <div
+                  class="gallery-stage"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Buka preview gambar SiCatatDuit"
+                >
+                  <img
+                    src="assets/images/sicatatduit-dashboard.png"
+                    alt="SiCatatDuit — Dashboard Keuangan"
+                    class="gallery-img active"
+                    data-label-id="Dashboard"
+                    data-label-en="Dashboard"
+                    data-caption-id="SiCatatDuit — Dashboard Keuangan (Saldo, Pemasukan, Pengeluaran &amp; Grafik Arus Kas)"
+                    data-caption-en="SiCatatDuit — Finance Dashboard (Balance, Income, Expenses &amp; Cash Flow Chart)"
+                  />
+                  <img
+                    src="assets/images/sicatatduit-transaksi.png"
+                    alt="SiCatatDuit — Manajemen Transaksi &amp; Bot Telegram"
+                    class="gallery-img"
+                    data-label-id="Transaksi"
+                    data-label-en="Transactions"
+                    data-caption-id="SiCatatDuit — Transaksi (Pencatatan via Bot Telegram, Filter Kategori &amp; Export CSV)"
+                    data-caption-en="SiCatatDuit — Transactions (Telegram Bot Sync, Category Filters &amp; CSV Export)"
+                  />
+                  <img
+                    src="assets/images/sicatatduit-dompet.png"
+                    alt="SiCatatDuit — Dompet &amp; Rekening"
+                    class="gallery-img"
+                    data-label-id="Dompet"
+                    data-label-en="Wallets"
+                    data-caption-id="SiCatatDuit — Dompet &amp; Rekening (Bank, E-Wallet, Tunai, Investasi &amp; Transfer Saldo)"
+                    data-caption-en="SiCatatDuit — Wallets &amp; Accounts (Bank, E-Wallet, Cash, Investments &amp; Transfers)"
+                  />
+                  <img
+                    src="assets/images/sicatatduit-bot.jpg"
+                    alt="SiCatatDuit — Bot Telegram AI"
+                    class="gallery-img"
+                    data-label-id="Bot Telegram"
+                    data-label-en="Telegram Bot"
+                    data-caption-id="SiCatatDuit — Bot Telegram AI (Catat Transaksi Bahasa Natural &amp; Analisis Keuangan)"
+                    data-caption-en="SiCatatDuit — AI Telegram Bot (Natural Language Expense Logging &amp; Financial Insights)"
+                  />
+                  <span class="gallery-zoom-hint">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                    </svg>
+                    <span data-i18n="preview.zoom">Perbesar</span>
+                  </span>
                 </div>
-                <span class="featured-badge">Featured</span>
+
+                <button
+                  class="gallery-nav gallery-prev"
+                  type="button"
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  class="gallery-nav gallery-next"
+                  type="button"
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+
+                <div
+                  class="gallery-dots"
+                  role="tablist"
+                  aria-label="Pilih gambar preview SiCatatDuit"
+                >
+                  <button
+                    class="gallery-dot active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Dashboard"
+                  >
+                    Dashboard
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Transaksi"
+                  >
+                    Transaksi
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="2"
+                    aria-label="Dompet"
+                  >
+                    Dompet
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="3"
+                    aria-label="Bot Telegram"
+                  >
+                    Bot
+                  </button>
+                </div>
+
+                <span class="featured-badge">AI · Finance App</span>
               </div>
 
               <div class="project-body">
                 <div class="project-meta">
                   <span class="lang-pill"
-                    ><span class="lang-dot dot-ts"></span>TypeScript</span
+                    ><span class="lang-dot dot-vue"></span>Vue 3 /
+                    Firebase</span
                   >
-                  <span class="repo-date" data-date-for="tele-web-bot"
-                    >Des 2026</span
-                  >
+                  <span class="repo-date">Personal Finance</span>
                 </div>
-                <h3>Tele Web Bot</h3>
-                <p data-i18n="proj.telebot">
-                  Bot Telegram berbasis AI untuk membuat website responsif
-                  langsung dari prompt chat menggunakan Vercel AI SDK (Gemini),
-                  lengkap dengan fitur revisi (/revisi) dan auto-deploy 24 jam
-                  ke Vercel Serverless Webhook.
+                <h3>SiCatatDuit — Personal Finance &amp; AI</h3>
+                <p data-i18n="proj.sicatatduit">
+                  Aplikasi pencatatan keuangan pribadi (SPA) berbasis Vue 3,
+                  Pinia, Tailwind CSS v4, dan Chart.js dengan backend Firebase
+                  (Firestore, Auth, Storage), endpoint serverless bot Telegram
+                  di Vercel, Google Gemini AI, serta OCR pemindai struk belanja
+                  via Tesseract.js.
                 </p>
                 <div class="tag-list">
-                  <span>TypeScript</span>
-                  <span>Vercel AI SDK</span>
-                  <span>Gemini</span>
-                  <span>grammY</span>
-                  <span>Vercel Blob</span>
+                  <span>Vue 3 &amp; Pinia</span>
+                  <span>Tailwind v4</span>
+                  <span>Firebase</span>
+                  <span>Gemini AI</span>
+                  <span>Tesseract OCR</span>
+                  <span>Vercel Bot</span>
                 </div>
                 <div class="project-links">
                   <a
-                    href="https://tele-web-bot-three.vercel.app"
+                    href="https://sicatat-duit.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn btn-sm btn-primary"
@@ -1182,14 +1291,228 @@
                     <span data-i18n="projects.liveDemo">Live Demo</span>
                     <span aria-hidden="true">↗</span>
                   </a>
-                  <a
-                    href="https://github.com/azzsyf/tele-web-bot"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-sm btn-outline"
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline open-preview-btn"
+                    data-open-gallery="sicatatduit"
                   >
-                    <span data-i18n="projects.sourceCode">Kode Sumber</span>
-                  </a>
+                    <span data-i18n="projects.preview">Lihat Preview</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 8: Bakoel Jaersey (Toko Online) -->
+            <article
+              class="project-card reveal"
+              data-category="fullstack"
+              data-repo="toko-online"
+            >
+              <div
+                class="project-preview preview-gallery"
+                data-gallery="bakoel"
+              >
+                <div
+                  class="gallery-stage"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Buka preview gambar Toko Online Bakoel Jaersey"
+                >
+                  <img
+                    src="assets/images/bakoel-store.jpg"
+                    alt="Bakoel Jaersey — Halaman Utama Storefront"
+                    class="gallery-img active"
+                    data-label-id="Storefront"
+                    data-label-en="Storefront"
+                    data-caption-id="Bakoel Jaersey — Halaman Utama Storefront (Laravel 12, Livewire 3.8 &amp; Tailwind CSS v4)"
+                    data-caption-en="Bakoel Jaersey — Storefront Home (Laravel 12, Livewire 3.8 &amp; Tailwind CSS v4)"
+                  />
+                  <img
+                    src="assets/images/bakoel-produk.jpg"
+                    alt="Bakoel Jaersey — Detail Produk &amp; Varian"
+                    class="gallery-img"
+                    data-label-id="Detail Produk"
+                    data-label-en="Product Detail"
+                    data-caption-id="Bakoel Jaersey — Detail Produk, Varian Ukuran/Warna &amp; Keranjang Interaktif"
+                    data-caption-en="Bakoel Jaersey — Product Detail, Size/Color Variants &amp; Interactive Cart"
+                  />
+                  <img
+                    src="assets/images/bakoel-checkout.png"
+                    alt="Bakoel Jaersey — Checkout &amp; Cek Ongkir RajaOngkir"
+                    class="gallery-img"
+                    data-label-id="Checkout"
+                    data-label-en="Checkout"
+                    data-caption-id="Bakoel Jaersey — Checkout &amp; Kalkulasi Ongkir Otomatis (RajaOngkir Komerce API v1)"
+                    data-caption-en="Bakoel Jaersey — Checkout &amp; Real-Time Shipping Rates (RajaOngkir Komerce API v1)"
+                  />
+                  <img
+                    src="assets/images/bakoel-konfirmasi.png"
+                    alt="Bakoel Jaersey — Konfirmasi Pesanan"
+                    class="gallery-img"
+                    data-label-id="Konfirmasi"
+                    data-label-en="Order Placed"
+                    data-caption-id="Bakoel Jaersey — Halaman Konfirmasi Pesanan &amp; Nomor Order Otomatis"
+                    data-caption-en="Bakoel Jaersey — Order Confirmation &amp; Automated Order Reference"
+                  />
+                  <img
+                    src="assets/images/bakoel-monitoring.png"
+                    alt="Bakoel Jaersey — Monitoring Pesanan Pelanggan"
+                    class="gallery-img"
+                    data-label-id="Tracking"
+                    data-label-en="Order Tracking"
+                    data-caption-id="Bakoel Jaersey — Monitoring Status Pesanan &amp; Pengiriman Pelanggan"
+                    data-caption-en="Bakoel Jaersey — Customer Order &amp; Delivery Status Tracking"
+                  />
+                  <img
+                    src="assets/images/bakoel-admin-pesanan.png"
+                    alt="TokoAdmin — Manajemen Pesanan"
+                    class="gallery-img"
+                    data-label-id="Admin Pesanan"
+                    data-label-en="Admin Orders"
+                    data-caption-id="TokoAdmin — Manajemen Pesanan, Status Pembayaran &amp; Pengiriman (Bootstrap 5.3)"
+                    data-caption-en="TokoAdmin — Order, Payment &amp; Fulfillment Management (Bootstrap 5.3)"
+                  />
+                  <img
+                    src="assets/images/bakoel-admin-dashboard.png"
+                    alt="TokoAdmin — Dashboard &amp; Grafik Pendapatan"
+                    class="gallery-img"
+                    data-label-id="Admin Dashboard"
+                    data-label-en="Admin Dashboard"
+                    data-caption-id="TokoAdmin — Dashboard Ringkasan Pendapatan &amp; Status Pesanan (Chart.js)"
+                    data-caption-en="TokoAdmin — Revenue Summary &amp; Order Status Dashboard (Chart.js)"
+                  />
+                  <span class="gallery-zoom-hint">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="14"
+                      height="14"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <path d="M21 21l-4.35-4.35M11 8v6M8 11h6"></path>
+                    </svg>
+                    <span data-i18n="preview.zoom">Perbesar</span>
+                  </span>
+                </div>
+
+                <button
+                  class="gallery-nav gallery-prev"
+                  type="button"
+                  aria-label="Gambar sebelumnya"
+                >
+                  ‹
+                </button>
+                <button
+                  class="gallery-nav gallery-next"
+                  type="button"
+                  aria-label="Gambar berikutnya"
+                >
+                  ›
+                </button>
+
+                <div
+                  class="gallery-dots"
+                  role="tablist"
+                  aria-label="Pilih gambar preview Bakoel Jaersey"
+                >
+                  <button
+                    class="gallery-dot active"
+                    type="button"
+                    data-slide="0"
+                    aria-label="Storefront"
+                  >
+                    Store
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="1"
+                    aria-label="Detail Produk"
+                  >
+                    Produk
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="2"
+                    aria-label="Checkout"
+                  >
+                    Checkout
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="3"
+                    aria-label="Konfirmasi"
+                  >
+                    Order
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="4"
+                    aria-label="Tracking"
+                  >
+                    Track
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="5"
+                    aria-label="Admin Pesanan"
+                  >
+                    Admin
+                  </button>
+                  <button
+                    class="gallery-dot"
+                    type="button"
+                    data-slide="6"
+                    aria-label="Admin Dashboard"
+                  >
+                    Stats
+                  </button>
+                </div>
+
+                <span class="featured-badge">E-Commerce · Full-Stack</span>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="lang-pill"
+                    ><span class="lang-dot dot-blade"></span>Laravel 12 /
+                    Livewire 3.8</span
+                  >
+                  <span class="repo-date">E-Commerce</span>
+                </div>
+                <h3>Bakoel Jaersey — Toko Online</h3>
+                <p data-i18n="proj.bakoel">
+                  Platform e-commerce full-stack berbasis PHP 8.2, Laravel 12,
+                  dan Livewire 3.8 dengan service layer (Cart, Checkout,
+                  RajaOngkir Komerce API v1 untuk cek ongkir JNE/J&amp;T/SiCepat),
+                  storefront Tailwind CSS v4, serta panel admin Bootstrap 5.3
+                  &amp; Chart.js.
+                </p>
+                <div class="tag-list">
+                  <span>Laravel 12</span>
+                  <span>Livewire 3.8</span>
+                  <span>RajaOngkir API</span>
+                  <span>Tailwind v4</span>
+                  <span>Bootstrap 5.3</span>
+                  <span>Chart.js</span>
+                </div>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-outline open-preview-btn"
+                    data-open-gallery="bakoel"
+                  >
+                    <span data-i18n="projects.preview">Lihat Preview</span>
+                  </button>
                 </div>
               </div>
             </article>
@@ -1222,17 +1545,17 @@
               <div class="project-body">
                 <div class="project-meta">
                   <span class="lang-pill"
-                    ><span class="lang-dot dot-html"></span>Company Profile &amp;
-                    Catalog</span
+                    ><span class="lang-dot dot-html"></span>Company Profile
+                    &amp; Catalog</span
                   >
                   <span class="repo-date">Live Production</span>
                 </div>
                 <h3>PT. Bangkit CCTV Online</h3>
                 <p data-i18n="proj.bangkit">
                   Website bisnis dan katalog untuk PT. Bangkit CCTV Online yang
-                  menampilkan layanan pengadaan serta jasa pemasangan CCTV, mesin
-                  kasir, PC gaming, dan solusi teknologi usaha untuk rumah maupun
-                  bisnis.
+                  menampilkan layanan pengadaan serta jasa pemasangan CCTV,
+                  mesin kasir, PC gaming, dan solusi teknologi usaha untuk rumah
+                  maupun bisnis.
                 </p>
                 <div class="tag-list">
                   <span>Company Profile</span>
@@ -1282,7 +1605,8 @@
               <div class="project-body">
                 <div class="project-meta">
                   <span class="lang-pill"
-                    ><span class="lang-dot dot-html"></span>Company Profile</span
+                    ><span class="lang-dot dot-html"></span>Company
+                    Profile</span
                   >
                   <span class="repo-date">Live Production</span>
                 </div>
@@ -1452,16 +1776,16 @@
                   <li data-i18n="timeline.t0p2">
                     <strong>CustPanel (Billing ISP)</strong> — Sistem penagihan
                     bulanan, manajemen pelanggan, pembayaran Winpay QRIS, dan
-                    peta jaringan FTTH. berbasis Laravel, Livewire, RBAC,
-                    Mysql, Leaflet.js, export PDF/Excel, serta integrasi
-                    WhatsApp API untuk pengiriman tagihan otomatis.
+                    peta jaringan FTTH. berbasis Laravel, Livewire, RBAC, Mysql,
+                    Leaflet.js, export PDF/Excel, serta integrasi WhatsApp API
+                    untuk pengiriman tagihan otomatis.
                   </li>
                   <li data-i18n="timeline.t0p3">
                     <strong>Cloudmin</strong> — Digitalisasi berkas operasional,
                     pengajuan FPD/FPP/RAB, alur approval, serta monitoring
-                    kasbon &amp; stok. berbasis Laravel, RBAC,
-                    Mysql dan integrasi WhatsApp API untuk notifikasi. FE
-                    menggunakan Vue.js.
+                    kasbon &amp; stok. berbasis Laravel, RBAC, Mysql dan
+                    integrasi WhatsApp API untuk notifikasi. FE menggunakan
+                    Vue.js.
                   </li>
                   <li data-i18n="timeline.t0p4">
                     <strong>Wadesk</strong> — Web omnichannel WhatsApp Helpdesk
@@ -1478,18 +1802,6 @@
             </li>
 
             <li class="timeline-item reveal">
-              <span class="timeline-date">Des 2026</span>
-              <div class="timeline-card">
-                <h3>Tele Web Bot — AI Website Generator</h3>
-                <p data-i18n="timeline.t1">
-                  Merilis bot Telegram TypeScript dengan Vercel AI SDK (Gemini)
-                  dan Vercel Serverless Webhook yang mampu membuat dan
-                  men-deploy website otomatis langsung dari chat.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item reveal">
               <span class="timeline-date">Okt 2026</span>
               <div class="timeline-card">
                 <h3>ZADEV.ID — Web &amp; Digital Studio</h3>
@@ -1497,20 +1809,6 @@
                   Membangun platform studio digital berbasis Laravel &amp; Blade
                   lengkap dengan konfigurasi Docker untuk layanan pembuatan
                   website bisnis dan branding.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item reveal">
-              <span class="timeline-date">Agu 2026</span>
-              <div class="timeline-card">
-                <h3 data-i18n="timeline.t3Title">
-                  Bloom &amp; Petal — Landing Page UMKM
-                </h3>
-                <p data-i18n="timeline.t3">
-                  Meluncurkan landing page toko bunga Bloom &amp; Petal dengan
-                  desain responsif yang ringan dan di-publish secara live
-                  melalui GitHub Pages.
                 </p>
               </div>
             </li>
@@ -1592,6 +1890,54 @@
                 <span>mohammadazizsyafii@gmail.com</span>
               </a>
 
+              <a
+                href="https://www.instagram.com/azzsyf_/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>@azzsyf_</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/zadev.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>@zadev.id</span>
+              </a>
+
               <a href="cv.html" class="btn btn-outline">
                 <svg
                   viewBox="0 0 24 24"
@@ -1604,7 +1950,9 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  ></path>
                   <polyline points="14 2 14 8 20 8"></polyline>
                   <line x1="16" y1="13" x2="8" y2="13"></line>
                   <line x1="16" y1="17" x2="8" y2="17"></line>

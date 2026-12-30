@@ -58,6 +58,7 @@
       "filter.all": "All",
       "filter.enterprise": "Enterprise (ISP)",
       "filter.ai": "AI & Bot",
+      "filter.fullstack": "Full-Stack",
       "filter.frontend": "Frontend",
       "projects.privateBadge": "🔒 Internal ISP · Private Repo",
       "proj.wadesk":
@@ -70,6 +71,10 @@
         "Android customer mobile app (MyUpaz APK) and backend services enabling Upaznet subscribers to check service status, view and pay bills, and request technical support.",
       "proj.telebot":
         "AI-powered Telegram bot that generates responsive websites directly from chat prompts using Vercel AI SDK (Gemini), complete with live revisions (/revisi) and 24/7 Vercel Serverless Webhook auto-deploy.",
+      "proj.sicatatduit":
+        "Personal finance SPA built with Vue 3, Pinia, Tailwind CSS v4, and Chart.js, powered by Firebase (Firestore, Auth, Storage), a Vercel Serverless Telegram bot, Google Gemini AI, and client-side receipt OCR via Tesseract.js.",
+      "proj.bakoel":
+        "Full-stack e-commerce platform built with PHP 8.2, Laravel 12, and Livewire 3.8 featuring dedicated Cart/Checkout/RajaOngkir (Komerce API v1 for JNE/J&T/SiCepat) services, a Tailwind CSS v4 storefront, and a Bootstrap 5.3 + Chart.js admin panel.",
       "proj.presensi":
         "Production-scale attendance & HR management system built with Laravel 12, Livewire 3 + Volt, Spatie Permission (RBAC), Google OAuth & Calendar, PDF/Excel reporting, AWS S3, Redis, and Docker.",
       "proj.bangkit":
